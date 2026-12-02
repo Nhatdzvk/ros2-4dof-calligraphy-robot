@@ -1,0 +1,6022 @@
+{
+  "schema_version": 1,
+  "joint_names": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4"
+  ],
+  "dt_s": 0.004,
+  "segments": [
+    {
+      "stroke_id": 0,
+      "is_air_travel": true,
+      "start_idx": 0,
+      "end_idx": 285,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": true,
+      "start_idx": 285,
+      "end_idx": 328,
+      "time_stretch_factor": 1.014536810370781
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 328,
+      "end_idx": 334,
+      "time_stretch_factor": 1.5900912310467192
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 334,
+      "end_idx": 371,
+      "time_stretch_factor": 1.0198094027746547
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 371,
+      "end_idx": 387,
+      "time_stretch_factor": 1.4311587257633287
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 387,
+      "end_idx": 403,
+      "time_stretch_factor": 1.4309916467010293
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 403,
+      "end_idx": 419,
+      "time_stretch_factor": 1.4314032794312856
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 419,
+      "end_idx": 435,
+      "time_stretch_factor": 1.4322774627690322
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 435,
+      "end_idx": 451,
+      "time_stretch_factor": 1.4335081525789217
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 451,
+      "end_idx": 467,
+      "time_stretch_factor": 1.4349811529429055
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 467,
+      "end_idx": 483,
+      "time_stretch_factor": 1.436567543477849
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 483,
+      "end_idx": 499,
+      "time_stretch_factor": 1.4381218580827932
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 499,
+      "end_idx": 515,
+      "time_stretch_factor": 1.4394831558793737
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 515,
+      "end_idx": 531,
+      "time_stretch_factor": 1.4404786163553287
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 531,
+      "end_idx": 547,
+      "time_stretch_factor": 1.4409234314048711
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 547,
+      "end_idx": 563,
+      "time_stretch_factor": 1.4409322791094008
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 563,
+      "end_idx": 579,
+      "time_stretch_factor": 1.440905615177452
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 579,
+      "end_idx": 595,
+      "time_stretch_factor": 1.44086348274084
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 595,
+      "end_idx": 611,
+      "time_stretch_factor": 1.4408097400654645
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 611,
+      "end_idx": 627,
+      "time_stretch_factor": 1.440748000911507
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 627,
+      "end_idx": 643,
+      "time_stretch_factor": 1.4406816028094074
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 643,
+      "end_idx": 659,
+      "time_stretch_factor": 1.44061358264857
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 659,
+      "end_idx": 675,
+      "time_stretch_factor": 1.44054665864378
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 675,
+      "end_idx": 691,
+      "time_stretch_factor": 1.440483217973876
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 691,
+      "end_idx": 707,
+      "time_stretch_factor": 1.4404253094954436
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 707,
+      "end_idx": 723,
+      "time_stretch_factor": 1.4403746410335512
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 723,
+      "end_idx": 739,
+      "time_stretch_factor": 1.4401976637606488
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 739,
+      "end_idx": 755,
+      "time_stretch_factor": 1.4394590768297524
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 755,
+      "end_idx": 771,
+      "time_stretch_factor": 1.4385261538907597
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 771,
+      "end_idx": 787,
+      "time_stretch_factor": 1.4375234510975672
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 787,
+      "end_idx": 803,
+      "time_stretch_factor": 1.4365346131557333
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 803,
+      "end_idx": 819,
+      "time_stretch_factor": 1.4356374602869038
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 819,
+      "end_idx": 835,
+      "time_stretch_factor": 1.4349045031366636
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 835,
+      "end_idx": 851,
+      "time_stretch_factor": 1.434405565132138
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 851,
+      "end_idx": 867,
+      "time_stretch_factor": 1.434214960764194
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 867,
+      "end_idx": 883,
+      "time_stretch_factor": 1.434432211364932
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 883,
+      "end_idx": 899,
+      "time_stretch_factor": 1.435264924851549
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 899,
+      "end_idx": 915,
+      "time_stretch_factor": 1.4398094968220545
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": false,
+      "start_idx": 915,
+      "end_idx": 938,
+      "time_stretch_factor": 1.0036123740916598
+    },
+    {
+      "stroke_id": 0,
+      "is_air_travel": true,
+      "start_idx": 938,
+      "end_idx": 1075,
+      "time_stretch_factor": 1.0011375737831332
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 1075,
+      "end_idx": 1164,
+      "time_stretch_factor": 1.0020859750418922
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": true,
+      "start_idx": 1164,
+      "end_idx": 1449,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": true,
+      "start_idx": 1449,
+      "end_idx": 1492,
+      "time_stretch_factor": 1.0145368103707788
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1492,
+      "end_idx": 1500,
+      "time_stretch_factor": 1.0036455121080328
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1500,
+      "end_idx": 1543,
+      "time_stretch_factor": 1.019622425648393
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1543,
+      "end_idx": 1561,
+      "time_stretch_factor": 1.1690081935254604
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1561,
+      "end_idx": 1579,
+      "time_stretch_factor": 1.1696163063014993
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1579,
+      "end_idx": 1597,
+      "time_stretch_factor": 1.1705936274953517
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1597,
+      "end_idx": 1615,
+      "time_stretch_factor": 1.1718075230344032
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1615,
+      "end_idx": 1633,
+      "time_stretch_factor": 1.1731080954679975
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1633,
+      "end_idx": 1651,
+      "time_stretch_factor": 1.1743249458006664
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1651,
+      "end_idx": 1669,
+      "time_stretch_factor": 1.175269645423274
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1669,
+      "end_idx": 1687,
+      "time_stretch_factor": 1.1757395684106953
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1687,
+      "end_idx": 1705,
+      "time_stretch_factor": 1.175734922092779
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1705,
+      "end_idx": 1723,
+      "time_stretch_factor": 1.1756265047476058
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1723,
+      "end_idx": 1741,
+      "time_stretch_factor": 1.1754776174766102
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1741,
+      "end_idx": 1759,
+      "time_stretch_factor": 1.1753236016368132
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1759,
+      "end_idx": 1777,
+      "time_stretch_factor": 1.1751917913214498
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1777,
+      "end_idx": 1795,
+      "time_stretch_factor": 1.1751012631070896
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1795,
+      "end_idx": 1813,
+      "time_stretch_factor": 1.1750629878807735
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1813,
+      "end_idx": 1831,
+      "time_stretch_factor": 1.175080288216329
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1831,
+      "end_idx": 1849,
+      "time_stretch_factor": 1.175109947310854
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1849,
+      "end_idx": 1867,
+      "time_stretch_factor": 1.1749360374131677
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1867,
+      "end_idx": 1885,
+      "time_stretch_factor": 1.1747447763120873
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1885,
+      "end_idx": 1903,
+      "time_stretch_factor": 1.1745906601057745
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1903,
+      "end_idx": 1921,
+      "time_stretch_factor": 1.1744843495230066
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1921,
+      "end_idx": 1939,
+      "time_stretch_factor": 1.174431927329866
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1939,
+      "end_idx": 1957,
+      "time_stretch_factor": 1.174435081831884
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1957,
+      "end_idx": 1975,
+      "time_stretch_factor": 1.1744914115268612
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1975,
+      "end_idx": 1993,
+      "time_stretch_factor": 1.1745948466377258
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 1993,
+      "end_idx": 2011,
+      "time_stretch_factor": 1.1747005607404677
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2011,
+      "end_idx": 2029,
+      "time_stretch_factor": 1.1747418621111485
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2029,
+      "end_idx": 2047,
+      "time_stretch_factor": 1.1747940121734024
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2047,
+      "end_idx": 2069,
+      "time_stretch_factor": 1.028740279770393
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2069,
+      "end_idx": 2092,
+      "time_stretch_factor": 1.0079517671731761
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2092,
+      "end_idx": 2115,
+      "time_stretch_factor": 1.0057235328560707
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2115,
+      "end_idx": 2135,
+      "time_stretch_factor": 1.0186963126569015
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2135,
+      "end_idx": 2153,
+      "time_stretch_factor": 1.1776363046583314
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2153,
+      "end_idx": 2171,
+      "time_stretch_factor": 1.1766320590485468
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": false,
+      "start_idx": 2171,
+      "end_idx": 2194,
+      "time_stretch_factor": 1.0036123740916354
+    },
+    {
+      "stroke_id": 1,
+      "is_air_travel": true,
+      "start_idx": 2194,
+      "end_idx": 2331,
+      "time_stretch_factor": 1.0011375737831334
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 2331,
+      "end_idx": 2616,
+      "time_stretch_factor": 1.0020125722226527
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": true,
+      "start_idx": 2616,
+      "end_idx": 2901,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": true,
+      "start_idx": 2901,
+      "end_idx": 2944,
+      "time_stretch_factor": 1.014536810370772
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 2944,
+      "end_idx": 2947,
+      "time_stretch_factor": 3.0
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 2947,
+      "end_idx": 2990,
+      "time_stretch_factor": 1.0010544526333087
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 2990,
+      "end_idx": 3010,
+      "time_stretch_factor": 1.2996426173784157
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3010,
+      "end_idx": 3030,
+      "time_stretch_factor": 1.2994567393492755
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3030,
+      "end_idx": 3050,
+      "time_stretch_factor": 1.2999178584229576
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3050,
+      "end_idx": 3070,
+      "time_stretch_factor": 1.3008510295980709
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3070,
+      "end_idx": 3089,
+      "time_stretch_factor": 1.2369791512005537
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3089,
+      "end_idx": 3108,
+      "time_stretch_factor": 1.2382416943255483
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3108,
+      "end_idx": 3127,
+      "time_stretch_factor": 1.23937217384514
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3127,
+      "end_idx": 3145,
+      "time_stretch_factor": 1.1748373613792689
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3145,
+      "end_idx": 3162,
+      "time_stretch_factor": 1.1096690863863947
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3162,
+      "end_idx": 3178,
+      "time_stretch_factor": 1.0443913055536163
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3178,
+      "end_idx": 3194,
+      "time_stretch_factor": 1.044386410309479
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3194,
+      "end_idx": 3210,
+      "time_stretch_factor": 1.0443825539757277
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3210,
+      "end_idx": 3226,
+      "time_stretch_factor": 1.0443811182576992
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3226,
+      "end_idx": 3242,
+      "time_stretch_factor": 1.0443821061261702
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3242,
+      "end_idx": 3258,
+      "time_stretch_factor": 1.0443842981815785
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3258,
+      "end_idx": 3274,
+      "time_stretch_factor": 1.044385456251346
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3274,
+      "end_idx": 3290,
+      "time_stretch_factor": 1.0443800904271285
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3290,
+      "end_idx": 3306,
+      "time_stretch_factor": 1.0442125355677554
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3306,
+      "end_idx": 3322,
+      "time_stretch_factor": 1.043990060023554
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3322,
+      "end_idx": 3338,
+      "time_stretch_factor": 1.0437699684177923
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3338,
+      "end_idx": 3354,
+      "time_stretch_factor": 1.0436222216613462
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3354,
+      "end_idx": 3370,
+      "time_stretch_factor": 1.043568230860546
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3370,
+      "end_idx": 3388,
+      "time_stretch_factor": 1.1740342996839095
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3388,
+      "end_idx": 3407,
+      "time_stretch_factor": 1.239344148344765
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3407,
+      "end_idx": 3426,
+      "time_stretch_factor": 1.2395002256649148
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3426,
+      "end_idx": 3446,
+      "time_stretch_factor": 1.304834704542312
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3446,
+      "end_idx": 3466,
+      "time_stretch_factor": 1.3046477574730075
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3466,
+      "end_idx": 3486,
+      "time_stretch_factor": 1.3044928712803914
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3486,
+      "end_idx": 3505,
+      "time_stretch_factor": 1.2391703265087004
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3505,
+      "end_idx": 3524,
+      "time_stretch_factor": 1.2391207125813737
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3524,
+      "end_idx": 3543,
+      "time_stretch_factor": 1.2391206021497565
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3543,
+      "end_idx": 3561,
+      "time_stretch_factor": 1.1739617773805082
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3561,
+      "end_idx": 3578,
+      "time_stretch_factor": 1.1091164421207946
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3578,
+      "end_idx": 3594,
+      "time_stretch_factor": 1.0441797567851123
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": false,
+      "start_idx": 3594,
+      "end_idx": 3617,
+      "time_stretch_factor": 1.0036123740916294
+    },
+    {
+      "stroke_id": 2,
+      "is_air_travel": true,
+      "start_idx": 3617,
+      "end_idx": 3754,
+      "time_stretch_factor": 1.0011375737831334
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 3754,
+      "end_idx": 3836,
+      "time_stretch_factor": 1.0096835510120248
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": true,
+      "start_idx": 3836,
+      "end_idx": 4121,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": true,
+      "start_idx": 4121,
+      "end_idx": 4164,
+      "time_stretch_factor": 1.014536810370779
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4164,
+      "end_idx": 4169,
+      "time_stretch_factor": 1.2694017012928862
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4169,
+      "end_idx": 4204,
+      "time_stretch_factor": 1.005674497313701
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4204,
+      "end_idx": 4217,
+      "time_stretch_factor": 1.2658384056100576
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4217,
+      "end_idx": 4230,
+      "time_stretch_factor": 1.265885846154202
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4230,
+      "end_idx": 4243,
+      "time_stretch_factor": 1.2662524892161549
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4243,
+      "end_idx": 4256,
+      "time_stretch_factor": 1.2668660214642236
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4256,
+      "end_idx": 4269,
+      "time_stretch_factor": 1.2676608000746468
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4269,
+      "end_idx": 4282,
+      "time_stretch_factor": 1.2685687790285822
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4282,
+      "end_idx": 4295,
+      "time_stretch_factor": 1.2695162014400776
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4295,
+      "end_idx": 4308,
+      "time_stretch_factor": 1.2704227350904038
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4308,
+      "end_idx": 4321,
+      "time_stretch_factor": 1.2712020570804963
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4321,
+      "end_idx": 4334,
+      "time_stretch_factor": 1.2717636189519541
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4334,
+      "end_idx": 4347,
+      "time_stretch_factor": 1.2720125861344074
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4347,
+      "end_idx": 4360,
+      "time_stretch_factor": 1.272010632470835
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4360,
+      "end_idx": 4373,
+      "time_stretch_factor": 1.2719726420605042
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4373,
+      "end_idx": 4386,
+      "time_stretch_factor": 1.271913806912055
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4386,
+      "end_idx": 4399,
+      "time_stretch_factor": 1.2718408631706302
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4399,
+      "end_idx": 4412,
+      "time_stretch_factor": 1.2717600081022649
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4412,
+      "end_idx": 4425,
+      "time_stretch_factor": 1.2716768320454515
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4425,
+      "end_idx": 4438,
+      "time_stretch_factor": 1.271596274023799
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4438,
+      "end_idx": 4451,
+      "time_stretch_factor": 1.2715225991810062
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4451,
+      "end_idx": 4464,
+      "time_stretch_factor": 1.2714593974440935
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4464,
+      "end_idx": 4477,
+      "time_stretch_factor": 1.2714096042183858
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4477,
+      "end_idx": 4490,
+      "time_stretch_factor": 1.2713755457436144
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4490,
+      "end_idx": 4503,
+      "time_stretch_factor": 1.2712541852828052
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4503,
+      "end_idx": 4516,
+      "time_stretch_factor": 1.2707463098934284
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4516,
+      "end_idx": 4532,
+      "time_stretch_factor": 1.044386172724885
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4532,
+      "end_idx": 4548,
+      "time_stretch_factor": 1.0488682862028127
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4548,
+      "end_idx": 4563,
+      "time_stretch_factor": 1.015836897495483
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4563,
+      "end_idx": 4579,
+      "time_stretch_factor": 1.0992833355101375
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4579,
+      "end_idx": 4595,
+      "time_stretch_factor": 1.1973376271579783
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4595,
+      "end_idx": 4611,
+      "time_stretch_factor": 1.3445132631518986
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4611,
+      "end_idx": 4626,
+      "time_stretch_factor": 1.4166624802398708
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4626,
+      "end_idx": 4641,
+      "time_stretch_factor": 1.464825109136139
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4641,
+      "end_idx": 4655,
+      "time_stretch_factor": 1.3704664382580938
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4655,
+      "end_idx": 4668,
+      "time_stretch_factor": 1.2724901082886986
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": false,
+      "start_idx": 4668,
+      "end_idx": 4691,
+      "time_stretch_factor": 1.0036123740916423
+    },
+    {
+      "stroke_id": 3,
+      "is_air_travel": true,
+      "start_idx": 4691,
+      "end_idx": 4828,
+      "time_stretch_factor": 1.0011375737831334
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 4828,
+      "end_idx": 4977,
+      "time_stretch_factor": 1.0035587219939561
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": true,
+      "start_idx": 4977,
+      "end_idx": 5262,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": true,
+      "start_idx": 5262,
+      "end_idx": 5305,
+      "time_stretch_factor": 1.0145368103707861
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5305,
+      "end_idx": 5308,
+      "time_stretch_factor": 3.0
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5308,
+      "end_idx": 5328,
+      "time_stretch_factor": 1.0202506330880785
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5328,
+      "end_idx": 5336,
+      "time_stretch_factor": 2.1584813215221437
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5336,
+      "end_idx": 5344,
+      "time_stretch_factor": 2.45552425925393
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5344,
+      "end_idx": 5352,
+      "time_stretch_factor": 2.4568017025038626
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5352,
+      "end_idx": 5360,
+      "time_stretch_factor": 2.4594370160750265
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5360,
+      "end_idx": 5368,
+      "time_stretch_factor": 2.462818032271182
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5368,
+      "end_idx": 5376,
+      "time_stretch_factor": 2.4665827203413695
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5376,
+      "end_idx": 5384,
+      "time_stretch_factor": 2.4704899927353674
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5384,
+      "end_idx": 5392,
+      "time_stretch_factor": 2.4743672434431025
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5392,
+      "end_idx": 5400,
+      "time_stretch_factor": 2.478085151059283
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5400,
+      "end_idx": 5408,
+      "time_stretch_factor": 2.481544161274509
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5408,
+      "end_idx": 5416,
+      "time_stretch_factor": 2.4846666426627944
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5416,
+      "end_idx": 5424,
+      "time_stretch_factor": 2.4873920603614352
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5424,
+      "end_idx": 5432,
+      "time_stretch_factor": 2.4896738692308396
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5432,
+      "end_idx": 5440,
+      "time_stretch_factor": 2.491477441131126
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5440,
+      "end_idx": 5448,
+      "time_stretch_factor": 2.4927786428416043
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5448,
+      "end_idx": 5456,
+      "time_stretch_factor": 2.493562840916588
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5456,
+      "end_idx": 5464,
+      "time_stretch_factor": 2.493824162429771
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5464,
+      "end_idx": 5472,
+      "time_stretch_factor": 2.493512120487101
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5472,
+      "end_idx": 5480,
+      "time_stretch_factor": 2.4925857488334424
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5480,
+      "end_idx": 5488,
+      "time_stretch_factor": 2.4910680590775254
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5488,
+      "end_idx": 5496,
+      "time_stretch_factor": 2.4889925840615006
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5496,
+      "end_idx": 5504,
+      "time_stretch_factor": 2.4864037205051
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5504,
+      "end_idx": 5512,
+      "time_stretch_factor": 2.483357395097135
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5512,
+      "end_idx": 5520,
+      "time_stretch_factor": 2.4799222522633806
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5520,
+      "end_idx": 5528,
+      "time_stretch_factor": 2.4761816369610234
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5528,
+      "end_idx": 5536,
+      "time_stretch_factor": 2.472236848778993
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5536,
+      "end_idx": 5544,
+      "time_stretch_factor": 2.4682125370675285
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5544,
+      "end_idx": 5552,
+      "time_stretch_factor": 2.4642659335524995
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5552,
+      "end_idx": 5560,
+      "time_stretch_factor": 2.4606035289665202
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5560,
+      "end_idx": 5568,
+      "time_stretch_factor": 2.457513787952734
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5568,
+      "end_idx": 5576,
+      "time_stretch_factor": 2.455439912132158
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5576,
+      "end_idx": 5584,
+      "time_stretch_factor": 2.4551782366134356
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5584,
+      "end_idx": 5592,
+      "time_stretch_factor": 1.569275722474628
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5592,
+      "end_idx": 5600,
+      "time_stretch_factor": 1.5906524956508934
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": false,
+      "start_idx": 5600,
+      "end_idx": 5623,
+      "time_stretch_factor": 1.0036123740916294
+    },
+    {
+      "stroke_id": 4,
+      "is_air_travel": true,
+      "start_idx": 5623,
+      "end_idx": 5760,
+      "time_stretch_factor": 1.0011375737831334
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 5760,
+      "end_idx": 5796,
+      "time_stretch_factor": 1.8768448322229496
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": true,
+      "start_idx": 5796,
+      "end_idx": 6081,
+      "time_stretch_factor": 1.0029247349352064
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": true,
+      "start_idx": 6081,
+      "end_idx": 6124,
+      "time_stretch_factor": 1.0145368103707828
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6124,
+      "end_idx": 6127,
+      "time_stretch_factor": 2.73152643207253
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6127,
+      "end_idx": 6147,
+      "time_stretch_factor": 1.0051056866421992
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6147,
+      "end_idx": 6155,
+      "time_stretch_factor": 2.355211595502913
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6155,
+      "end_idx": 6163,
+      "time_stretch_factor": 2.355270216037183
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6163,
+      "end_idx": 6171,
+      "time_stretch_factor": 2.3580515987355346
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6171,
+      "end_idx": 6179,
+      "time_stretch_factor": 2.362235536223801
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6179,
+      "end_idx": 6187,
+      "time_stretch_factor": 2.3671412205490334
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6187,
+      "end_idx": 6195,
+      "time_stretch_factor": 2.3723532003966152
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6195,
+      "end_idx": 6203,
+      "time_stretch_factor": 2.377593206978776
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6203,
+      "end_idx": 6211,
+      "time_stretch_factor": 2.382664468790115
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6211,
+      "end_idx": 6219,
+      "time_stretch_factor": 2.3874237103571314
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6219,
+      "end_idx": 6227,
+      "time_stretch_factor": 2.3917655540683547
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6227,
+      "end_idx": 6235,
+      "time_stretch_factor": 2.395613121554147
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6235,
+      "end_idx": 6243,
+      "time_stretch_factor": 2.398911989875039
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6243,
+      "end_idx": 6251,
+      "time_stretch_factor": 2.401626075389887
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6251,
+      "end_idx": 6259,
+      "time_stretch_factor": 2.403734679248334
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6259,
+      "end_idx": 6267,
+      "time_stretch_factor": 2.405230262136183
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6267,
+      "end_idx": 6275,
+      "time_stretch_factor": 2.406116695573797
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6275,
+      "end_idx": 6283,
+      "time_stretch_factor": 2.406407264071635
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6283,
+      "end_idx": 6291,
+      "time_stretch_factor": 2.405882362559759
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6291,
+      "end_idx": 6299,
+      "time_stretch_factor": 2.4043396167969875
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6299,
+      "end_idx": 6307,
+      "time_stretch_factor": 2.4018463418150997
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6307,
+      "end_idx": 6315,
+      "time_stretch_factor": 2.3984878944240426
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6315,
+      "end_idx": 6323,
+      "time_stretch_factor": 2.3943674493938008
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6323,
+      "end_idx": 6331,
+      "time_stretch_factor": 2.3896058658372517
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6331,
+      "end_idx": 6339,
+      "time_stretch_factor": 2.3843425313973867
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6339,
+      "end_idx": 6347,
+      "time_stretch_factor": 2.3787377085703856
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6347,
+      "end_idx": 6355,
+      "time_stretch_factor": 2.3729773051752634
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6355,
+      "end_idx": 6363,
+      "time_stretch_factor": 2.3672818034933907
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6363,
+      "end_idx": 6371,
+      "time_stretch_factor": 2.361922896142817
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6371,
+      "end_idx": 6379,
+      "time_stretch_factor": 2.357255888053187
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6379,
+      "end_idx": 6387,
+      "time_stretch_factor": 2.353788905342026
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6387,
+      "end_idx": 6395,
+      "time_stretch_factor": 2.3523561508050115
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6395,
+      "end_idx": 6403,
+      "time_stretch_factor": 2.0621919859954763
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6403,
+      "end_idx": 6411,
+      "time_stretch_factor": 1.530466558653606
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6411,
+      "end_idx": 6419,
+      "time_stretch_factor": 1.5444417905699523
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": false,
+      "start_idx": 6419,
+      "end_idx": 6442,
+      "time_stretch_factor": 1.0036123740916254
+    },
+    {
+      "stroke_id": 5,
+      "is_air_travel": true,
+      "start_idx": 6442,
+      "end_idx": 6579,
+      "time_stretch_factor": 1.0011375737831336
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 6579,
+      "end_idx": 6677,
+      "time_stretch_factor": 1.0026531306633242
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": true,
+      "start_idx": 6677,
+      "end_idx": 6962,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": true,
+      "start_idx": 6962,
+      "end_idx": 7005,
+      "time_stretch_factor": 1.0145368103707813
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7005,
+      "end_idx": 7010,
+      "time_stretch_factor": 1.0932174008803461
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7010,
+      "end_idx": 7040,
+      "time_stretch_factor": 1.0217850635070094
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7040,
+      "end_idx": 7051,
+      "time_stretch_factor": 1.4737721502562295
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7051,
+      "end_idx": 7062,
+      "time_stretch_factor": 1.4739242846682017
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7062,
+      "end_idx": 7073,
+      "time_stretch_factor": 1.4748536347380081
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7073,
+      "end_idx": 7084,
+      "time_stretch_factor": 1.4763747874020727
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7084,
+      "end_idx": 7095,
+      "time_stretch_factor": 1.4783251002938862
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7095,
+      "end_idx": 7106,
+      "time_stretch_factor": 1.480539387964899
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7106,
+      "end_idx": 7117,
+      "time_stretch_factor": 1.4828402909058487
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7117,
+      "end_idx": 7128,
+      "time_stretch_factor": 1.4850352637727593
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7128,
+      "end_idx": 7139,
+      "time_stretch_factor": 1.4869175672901693
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7139,
+      "end_idx": 7150,
+      "time_stretch_factor": 1.4882706088450106
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7150,
+      "end_idx": 7161,
+      "time_stretch_factor": 1.4888689559764112
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7161,
+      "end_idx": 7172,
+      "time_stretch_factor": 1.488852905568143
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7172,
+      "end_idx": 7183,
+      "time_stretch_factor": 1.4887289492878715
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7183,
+      "end_idx": 7194,
+      "time_stretch_factor": 1.4885411918431857
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7194,
+      "end_idx": 7205,
+      "time_stretch_factor": 1.4883134648254501
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7205,
+      "end_idx": 7216,
+      "time_stretch_factor": 1.4880672132241273
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7216,
+      "end_idx": 7227,
+      "time_stretch_factor": 1.4878212152442074
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7227,
+      "end_idx": 7238,
+      "time_stretch_factor": 1.4875914038308564
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7238,
+      "end_idx": 7249,
+      "time_stretch_factor": 1.487390773681348
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7249,
+      "end_idx": 7260,
+      "time_stretch_factor": 1.4872293608146434
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7260,
+      "end_idx": 7271,
+      "time_stretch_factor": 1.487114284267375
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7271,
+      "end_idx": 7282,
+      "time_stretch_factor": 1.487049841767835
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7282,
+      "end_idx": 7293,
+      "time_stretch_factor": 1.4868257749573193
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7293,
+      "end_idx": 7304,
+      "time_stretch_factor": 1.4858725981025807
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7304,
+      "end_idx": 7315,
+      "time_stretch_factor": 1.4848037596224881
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7315,
+      "end_idx": 7326,
+      "time_stretch_factor": 1.4837439271794326
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7326,
+      "end_idx": 7337,
+      "time_stretch_factor": 1.4827610501341724
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7337,
+      "end_idx": 7348,
+      "time_stretch_factor": 1.4819222099244274
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7348,
+      "end_idx": 7359,
+      "time_stretch_factor": 1.481296739281829
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7359,
+      "end_idx": 7370,
+      "time_stretch_factor": 1.4809637758036691
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7370,
+      "end_idx": 7381,
+      "time_stretch_factor": 1.4810323304163722
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7381,
+      "end_idx": 7392,
+      "time_stretch_factor": 1.4817114754032643
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7392,
+      "end_idx": 7403,
+      "time_stretch_factor": 1.4861414537425721
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7403,
+      "end_idx": 7414,
+      "time_stretch_factor": 1.4888888888880711
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": false,
+      "start_idx": 7414,
+      "end_idx": 7437,
+      "time_stretch_factor": 1.0036123740916343
+    },
+    {
+      "stroke_id": 6,
+      "is_air_travel": true,
+      "start_idx": 7437,
+      "end_idx": 7574,
+      "time_stretch_factor": 1.0011375737831334
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 7574,
+      "end_idx": 7660,
+      "time_stretch_factor": 1.0035349466188177
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": true,
+      "start_idx": 7660,
+      "end_idx": 7945,
+      "time_stretch_factor": 1.0029247349352066
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": true,
+      "start_idx": 7945,
+      "end_idx": 7988,
+      "time_stretch_factor": 1.014536810370773
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 7988,
+      "end_idx": 7991,
+      "time_stretch_factor": 3.0
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 7991,
+      "end_idx": 8029,
+      "time_stretch_factor": 1.0257577762835772
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8029,
+      "end_idx": 8043,
+      "time_stretch_factor": 1.2209081908687178
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8043,
+      "end_idx": 8058,
+      "time_stretch_factor": 1.3078810193298327
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8058,
+      "end_idx": 8074,
+      "time_stretch_factor": 1.3957186805912132
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8074,
+      "end_idx": 8090,
+      "time_stretch_factor": 1.3970504772483365
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8090,
+      "end_idx": 8107,
+      "time_stretch_factor": 1.4862975637130695
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8107,
+      "end_idx": 8124,
+      "time_stretch_factor": 1.4884916662772891
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8124,
+      "end_idx": 8142,
+      "time_stretch_factor": 1.5783108161793378
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8142,
+      "end_idx": 8160,
+      "time_stretch_factor": 1.5517221261206062
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8160,
+      "end_idx": 8178,
+      "time_stretch_factor": 1.5169277306299869
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8178,
+      "end_idx": 8195,
+      "time_stretch_factor": 1.4327456770774143
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8195,
+      "end_idx": 8212,
+      "time_stretch_factor": 1.4477297768789503
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8212,
+      "end_idx": 8228,
+      "time_stretch_factor": 1.4044259551703426
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8228,
+      "end_idx": 8242,
+      "time_stretch_factor": 1.2284823242767333
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8242,
+      "end_idx": 8255,
+      "time_stretch_factor": 1.1404419603693297
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8255,
+      "end_idx": 8267,
+      "time_stretch_factor": 1.0525217491263354
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8267,
+      "end_idx": 8280,
+      "time_stretch_factor": 1.1410199054403558
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8280,
+      "end_idx": 8293,
+      "time_stretch_factor": 1.1397316343804587
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8293,
+      "end_idx": 8306,
+      "time_stretch_factor": 1.139680081874939
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8306,
+      "end_idx": 8319,
+      "time_stretch_factor": 1.1395511687323836
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8319,
+      "end_idx": 8332,
+      "time_stretch_factor": 1.1393791087603502
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8332,
+      "end_idx": 8345,
+      "time_stretch_factor": 1.1391932164901426
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8345,
+      "end_idx": 8358,
+      "time_stretch_factor": 1.1390177346736539
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8358,
+      "end_idx": 8371,
+      "time_stretch_factor": 1.138871451009819
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8371,
+      "end_idx": 8384,
+      "time_stretch_factor": 1.138767588291146
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8384,
+      "end_idx": 8397,
+      "time_stretch_factor": 1.1387139188957702
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8397,
+      "end_idx": 8410,
+      "time_stretch_factor": 1.1385263851789174
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8410,
+      "end_idx": 8423,
+      "time_stretch_factor": 1.1378567424393353
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8423,
+      "end_idx": 8436,
+      "time_stretch_factor": 1.1371532861467428
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8436,
+      "end_idx": 8449,
+      "time_stretch_factor": 1.1365193078404172
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8449,
+      "end_idx": 8462,
+      "time_stretch_factor": 1.136037553390784
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8462,
+      "end_idx": 8475,
+      "time_stretch_factor": 1.1358031013348193
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8475,
+      "end_idx": 8488,
+      "time_stretch_factor": 1.135965834292399
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8488,
+      "end_idx": 8501,
+      "time_stretch_factor": 1.138220195090302
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8501,
+      "end_idx": 8514,
+      "time_stretch_factor": 1.139705829930388
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": false,
+      "start_idx": 8514,
+      "end_idx": 8537,
+      "time_stretch_factor": 1.0036123740916414
+    },
+    {
+      "stroke_id": 7,
+      "is_air_travel": true,
+      "start_idx": 8537,
+      "end_idx": 8674,
+      "time_stretch_factor": 1.0011375737831332
+    },
+    {
+      "stroke_id": null,
+      "is_air_travel": true,
+      "start_idx": 8674,
+      "end_idx": 8761,
+      "time_stretch_factor": 1.0097686875947758
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": true,
+      "start_idx": 8761,
+      "end_idx": 9046,
+      "time_stretch_factor": 1.0029247349352068
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": true,
+      "start_idx": 9046,
+      "end_idx": 9089,
+      "time_stretch_factor": 1.0145368103707801
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9089,
+      "end_idx": 9092,
+      "time_stretch_factor": 3.0
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9092,
+      "end_idx": 9134,
+      "time_stretch_factor": 1.0199912142407714
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9134,
+      "end_idx": 9151,
+      "time_stretch_factor": 1.2031369079389962
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9151,
+      "end_idx": 9169,
+      "time_stretch_factor": 1.273842684315386
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9169,
+      "end_idx": 9187,
+      "time_stretch_factor": 1.2743154294864343
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9187,
+      "end_idx": 9206,
+      "time_stretch_factor": 1.3460862581595232
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9206,
+      "end_idx": 9226,
+      "time_stretch_factor": 1.4183916633799412
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9226,
+      "end_idx": 9246,
+      "time_stretch_factor": 1.4201793109443006
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9246,
+      "end_idx": 9266,
+      "time_stretch_factor": 1.4014530656129038
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9266,
+      "end_idx": 9286,
+      "time_stretch_factor": 1.3835843556642464
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9286,
+      "end_idx": 9305,
+      "time_stretch_factor": 1.3143913983497557
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9305,
+      "end_idx": 9323,
+      "time_stretch_factor": 1.2803050453245026
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9323,
+      "end_idx": 9338,
+      "time_stretch_factor": 1.0662997396859681
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9338,
+      "end_idx": 9353,
+      "time_stretch_factor": 1.0658355031789362
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9353,
+      "end_idx": 9368,
+      "time_stretch_factor": 1.066866577715001
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9368,
+      "end_idx": 9383,
+      "time_stretch_factor": 1.065000800648157
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9383,
+      "end_idx": 9398,
+      "time_stretch_factor": 1.0650030363797436
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9398,
+      "end_idx": 9413,
+      "time_stretch_factor": 1.0650029833017751
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9413,
+      "end_idx": 9428,
+      "time_stretch_factor": 1.0649988502365308
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9428,
+      "end_idx": 9443,
+      "time_stretch_factor": 1.0649419975036232
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9443,
+      "end_idx": 9458,
+      "time_stretch_factor": 1.0648081278585413
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9458,
+      "end_idx": 9473,
+      "time_stretch_factor": 1.0646362703340735
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9473,
+      "end_idx": 9488,
+      "time_stretch_factor": 1.0644592829067463
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9488,
+      "end_idx": 9503,
+      "time_stretch_factor": 1.0643034580975612
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9503,
+      "end_idx": 9518,
+      "time_stretch_factor": 1.0641881125242203
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9518,
+      "end_idx": 9533,
+      "time_stretch_factor": 1.064125582563744
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9533,
+      "end_idx": 9548,
+      "time_stretch_factor": 1.0641215516101203
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9548,
+      "end_idx": 9563,
+      "time_stretch_factor": 1.0640483132428074
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9563,
+      "end_idx": 9578,
+      "time_stretch_factor": 1.063681681177411
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9578,
+      "end_idx": 9599,
+      "time_stretch_factor": 1.0073727388816989
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9599,
+      "end_idx": 9622,
+      "time_stretch_factor": 1.0188851630266265
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9622,
+      "end_idx": 9645,
+      "time_stretch_factor": 1.0184284549859244
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9645,
+      "end_idx": 9665,
+      "time_stretch_factor": 1.025885498003156
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9665,
+      "end_idx": 9684,
+      "time_stretch_factor": 1.2972811987944306
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9684,
+      "end_idx": 9702,
+      "time_stretch_factor": 1.2788036865883383
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9702,
+      "end_idx": 9719,
+      "time_stretch_factor": 1.2074415850936409
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": false,
+      "start_idx": 9719,
+      "end_idx": 9742,
+      "time_stretch_factor": 1.0036123740916294
+    },
+    {
+      "stroke_id": 8,
+      "is_air_travel": true,
+      "start_idx": 9742,
+      "end_idx": 9879,
+      "time_stretch_factor": 1.0011375737831334
+    }
+  ],
+  "paper_calibration": {
+    "p0_base_m": [
+      0.175,
+      -0.1485,
+      0.0
+    ],
+    "px_base_m": [
+      0.385,
+      -0.1485,
+      0.0
+    ],
+    "py_base_m": [
+      0.175,
+      0.1485,
+      0.0
+    ],
+    "T_base_paper": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.175
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -0.1485
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "stroke_plan": {
+    "plan_id": "calligraphy_tam",
+    "mode": "calligraphy",
+    "provenance": "curated_svg",
+    "canvas_size_m": [
+      0.21,
+      0.297
+    ],
+    "safe_z_m": 0.015,
+    "metadata": {
+      "text": "Tâm",
+      "source_dir": "D:\\download\\lap trinh robot\\assets\\calligraphy_svg"
+    },
+    "strokes": [
+      {
+        "stroke_id": 0,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.03656982761908306,
+            "y_m": 0.16851479735659686,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.03851033518906714,
+            "y_m": 0.16870697011958505,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.03955522388059702,
+            "y_m": 0.16881044776119405,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.03955522388059702,
+            "y_m": 0.16881044776119405,
+            "z_m": -0.00011154923228766915,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010719402985074624,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04061600624198455,
+            "y_m": 0.16891549938813444,
+            "z_m": -0.00023021646008807213,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013034344002436794,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04167699899227205,
+            "y_m": 0.16901840412908284,
+            "z_m": -0.0003550519740570335,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001527570553761803,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04273821335524235,
+            "y_m": 0.169118997445523,
+            "z_m": -0.00048096053106525737,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017417160986902222,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04379965890088087,
+            "y_m": 0.1692171209828327,
+            "z_m": -0.000604210162451398,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019432383746573255,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.044861343736522494,
+            "y_m": 0.16931262028875113,
+            "z_m": -0.0007216212406767561,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002129504721291502,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04592327464366506,
+            "y_m": 0.16940534291562948,
+            "z_m": -0.0008303022182494064,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002297882478221139,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.046985457170854845,
+            "y_m": 0.1694951367987286,
+            "z_m": -0.0009275431019001221,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024457389850746263,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04804789568983561,
+            "y_m": 0.16958184883135916,
+            "z_m": -0.0010107703753600597,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025704415814803536,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04911059341977431,
+            "y_m": 0.16966532357709885,
+            "z_m": -0.0010775313213869547,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002669357607066707,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05017355242259674,
+            "y_m": 0.16974540207268235,
+            "z_m": -0.0011254953901796562,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002739854401462077,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05123677357103948,
+            "y_m": 0.16982192068434127,
+            "z_m": -0.0011524678621142187,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027792993042948517,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05230025648984993,
+            "y_m": 0.16989470998661932,
+            "z_m": -0.0011575402862752816,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027867017289064876,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.053363999469462985,
+            "y_m": 0.16996359363679278,
+            "z_m": -0.0011540917921812048,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027816697118489184,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05442799935051079,
+            "y_m": 0.17002838722053093,
+            "z_m": -0.0011467381728681551,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002770931820895522,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05549225137646395,
+            "y_m": 0.17008889704565672,
+            "z_m": -0.0011357529779205742,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027548717636308256,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05655674901061363,
+            "y_m": 0.17014491886103864,
+            "z_m": -0.001121413866097139,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027338732476393534,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05762148371231581,
+            "y_m": 0.17019623647686188,
+            "z_m": -0.0011040015341906497,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027083199805056344,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.058686444666020944,
+            "y_m": 0.17024262026084772,
+            "z_m": -0.0010837987380751713,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0026785956698141935,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.059751618454795076,
+            "y_m": 0.17028382548237259,
+            "z_m": -0.001061089389931782,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0026450840231495576,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06081698866793369,
+            "y_m": 0.17031959047282597,
+            "z_m": -0.0010361577189149892,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002608168748096253,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.061882535429588624,
+            "y_m": 0.17034963456578106,
+            "z_m": -0.00100928748518396,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002568233552238805,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06294823483197236,
+            "y_m": 0.17037365577444394,
+            "z_m": -0.0009807612394673695,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025256621431617417,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06401405825243987,
+            "y_m": 0.17039132815610045,
+            "z_m": -0.0009508596223083142,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002480838228449588,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06507997152826164,
+            "y_m": 0.17040229880352262,
+            "z_m": -0.000916595678362389,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024292138994821797,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06614593395584482,
+            "y_m": 0.17040618439101318,
+            "z_m": -0.0008682008746869766,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002355801401157477,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0672118970719007,
+            "y_m": 0.17040256718729271,
+            "z_m": -0.0008063951294099504,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00226114287176363,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0682778031619007,
+            "y_m": 0.17039099042787895,
+            "z_m": -0.0007328312684557524,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00214703960523911,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.06934358342508583,
+            "y_m": 0.17037095291479978,
+            "z_m": -0.0006492567227866402,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002015292895522387,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07040915570369631,
+            "y_m": 0.17034190267986044,
+            "z_m": -0.0005575238191121549,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018677040365519336,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07147442165501112,
+            "y_m": 0.17030322950717028,
+            "z_m": -0.0004596172236531153,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017060743222662197,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07253926320510988,
+            "y_m": 0.17025425605844402,
+            "z_m": -0.0003577141926109514,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001532205046603716,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07360353806868469,
+            "y_m": 0.17019422727698588,
+            "z_m": -0.00025431925031065065,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013478975035028933,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07466707404325763,
+            "y_m": 0.17012229765822903,
+            "z_m": -0.00015260930526310364,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001154952986902223,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07572966167934903,
+            "y_m": 0.17003751585948437,
+            "z_m": -5.765143426079133e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0009551727907401761,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.07679104477611941,
+            "y_m": 0.16993880597014924,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0789815919089196,
+            "y_m": 0.16973508248357774,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.08077385774484704,
+            "y_m": 0.16956839963092835,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 1,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.058288152637419814,
+            "y_m": 0.1729366002907424,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.05821339073652978,
+            "y_m": 0.17098803398235685,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.05817313432835822,
+            "y_m": 0.16993880597014924,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05817313432835822,
+            "y_m": 0.16993880597014924,
+            "z_m": -0.0002794133908252365,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013935223880597012,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.058116787536886275,
+            "y_m": 0.1684702042072093,
+            "z_m": -0.00043893081299139624,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001671291808711544,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05806068834730659,
+            "y_m": 0.1670015929646909,
+            "z_m": -0.0005971665603875493,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019319001839780683,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.058004796355947914,
+            "y_m": 0.16553297382161908,
+            "z_m": -0.0007480541472916604,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021707872360645745,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05794907258590378,
+            "y_m": 0.16406434828574348,
+            "z_m": -0.0008863432796324359,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023833926871763625,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05789347919567092,
+            "y_m": 0.1625957178084114,
+            "z_m": -0.0010072213514972879,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025651562595187323,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.057837979209751894,
+            "y_m": 0.16112708379814136,
+            "z_m": -0.0011061782450325945,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027115176752969842,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.057782536265617995,
+            "y_m": 0.15965844763324358,
+            "z_m": -0.001178966525298837,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0028179166567164175,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05772711437204507,
+            "y_m": 0.15818981067376614,
+            "z_m": -0.001221611430659389,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0028797929259823333,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0576716776742559,
+            "y_m": 0.1567211742730608,
+            "z_m": -0.0012311443567238494,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0028935802081585787,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.057616190221546806,
+            "y_m": 0.15525253978918652,
+            "z_m": -0.0012207544855041942,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002878552754281965,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0575606157331687,
+            "y_m": 0.15378390859642752,
+            "z_m": -0.0011982516787722448,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0028459396137678946,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0575049173581676,
+            "y_m": 0.1523152820971588,
+            "z_m": -0.0011657908204719266,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002798731738044471,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05744905742467199,
+            "y_m": 0.1508466617343236,
+            "z_m": -0.0011255402203901874,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0027399200785397965,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05739299717372715,
+            "y_m": 0.14937804900482385,
+            "z_m": -0.001079659622131502,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0026724955866819743,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05733669647219471,
+            "y_m": 0.1479094454741355,
+            "z_m": -0.0010302817946190165,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002599449213899107,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05728011349842727,
+            "y_m": 0.1464408527925505,
+            "z_m": -0.0009794974881740057,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025237719116192976,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.057223204393333095,
+            "y_m": 0.14497227271348473,
+            "z_m": -0.0009293440060719323,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002448454631270648,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05716592286799672,
+            "y_m": 0.1435037071144164,
+            "z_m": -0.0008802908049071782,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023741974796035515,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05710821975710853,
+            "y_m": 0.1420351580211505,
+            "z_m": -0.0008250965935017397,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022898963186578874,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05705004250493475,
+            "y_m": 0.1405666276362579,
+            "z_m": -0.0007638529319572181,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021953567562501466,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05699133456722757,
+            "y_m": 0.13909811837279834,
+            "z_m": -0.0006981366907414248,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020926363536165325,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05693203470804116,
+            "y_m": 0.13762963289476268,
+            "z_m": -0.0006295039236091341,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019837926719932517,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.056872076164469744,
+            "y_m": 0.1361611741660715,
+            "z_m": -0.0005594773954564271,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001870883272616509,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05681138564426594,
+            "y_m": 0.13469274551061608,
+            "z_m": -0.0004895338860765893,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017559657167225094,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05674988211024803,
+            "y_m": 0.13322435068662897,
+            "z_m": -0.0004210908157185971,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016410975655474587,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.056687475290062427,
+            "y_m": 0.13175599397990198,
+            "z_m": -0.00035549168638404914,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001528336380327561,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0566240638282425,
+            "y_m": 0.13028768032205046,
+            "z_m": -0.0002929317481610312,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014178434529393846,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05655953296653307,
+            "y_m": 0.1288194154425716,
+            "z_m": -0.0002315997269478596,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013060044179104475,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.05649375159327426,
+            "y_m": 0.1273512060671792,
+            "z_m": -0.00017185400578454064,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001192656402071276,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.056084418119016675,
+            "y_m": 0.1259555561506426,
+            "z_m": -0.00011439501335640536,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010778260737130672,
+            "v_cap_mps": 0.03190497988420391,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0550552962390923,
+            "y_m": 0.12493542568487913,
+            "z_m": -6.0444517571743126e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.000961540101127018,
+            "v_cap_mps": 0.0297878128677877,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.053631866173679064,
+            "y_m": 0.12464594865773919,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.03498103713339305,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.052203519092194076,
+            "y_m": 0.12496457122119553,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0508955681375514,
+            "y_m": 0.1256296793181224,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.049710447761194036,
+            "y_m": 0.12649701492537316,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.047935105525639475,
+            "y_m": 0.12779630701980618,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.04648255278745848,
+            "y_m": 0.12885936418797864,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 2,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.11580399595625894,
+            "y_m": 0.1511379892142665,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.1139154284354369,
+            "y_m": 0.15162359473245596,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.11289850746268656,
+            "y_m": 0.15188507462686568,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11289850746268656,
+            "y_m": 0.15188507462686568,
+            "z_m": -1.7949050154564946e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085755223880597,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11147377159863624,
+            "y_m": 0.15225141556512567,
+            "z_m": -0.0001375062143139795,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0011248635223880595,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11002329244324781,
+            "y_m": 0.1524962923069018,
+            "z_m": -0.00027406093990075707,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013838442985074624,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10855655850647798,
+            "y_m": 0.15260722084196585,
+            "z_m": -0.0004137478686418895,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016286142089552234,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10708611962643011,
+            "y_m": 0.15257287108185796,
+            "z_m": -0.0005486813708572549,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018532928955223875,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10562750292212038,
+            "y_m": 0.1523842379675775,
+            "z_m": -0.0006723887209936901,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002051999999999999,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10419867233295402,
+            "y_m": 0.1520358093287089,
+            "z_m": -0.0007790089772801769,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002218855164179103,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10281904260377481,
+            "y_m": 0.15152644543803925,
+            "z_m": -0.00086306696676486,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023479780298507457,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10150822852908248,
+            "y_m": 0.15085971535360598,
+            "z_m": -0.0009194254423824812,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002433488238805969,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10028482943104863,
+            "y_m": 0.15004359871018966,
+            "z_m": -0.0009444079161102819,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024711392823636917,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09916553309510508,
+            "y_m": 0.14908968163543898,
+            "z_m": -0.0009586227505667508,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002492495583307949,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0981646790643862,
+            "y_m": 0.1480121261177656,
+            "z_m": -0.0009713667516242503,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025116017471824544,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09729424075854168,
+            "y_m": 0.14682670237478807,
+            "z_m": -0.000982550497543095,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002528337766676819,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09656406441997609,
+            "y_m": 0.14555007206537993,
+            "z_m": -0.00099208529061502,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002542583634480657,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09598217232395195,
+            "y_m": 0.14419937592225707,
+            "z_m": -0.0009998833157181964,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025542193432835816,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09555497319306526,
+            "y_m": 0.14279207339342068,
+            "z_m": -0.0010058578093714197,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002563124885775205,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09528728609492884,
+            "y_m": 0.14134592222239356,
+            "z_m": -0.00100992324098157,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002569180254645141,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09518215252373825,
+            "y_m": 0.13987896484037102,
+            "z_m": -0.0010119955082597307,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002572265442583003,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.0952404787022293,
+            "y_m": 0.13840939649747774,
+            "z_m": -0.001008756425849867,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002567442684513293,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09546073545306297,
+            "y_m": 0.13695525108043993,
+            "z_m": -0.0009825678639809182,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0025283637325442753,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09584961262540433,
+            "y_m": 0.1355370941122955,
+            "z_m": -0.0009349714563583554,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024569353814020275,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09642596567410967,
+            "y_m": 0.13418457513328175,
+            "z_m": -0.0008710760712147391,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002360179773134328,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09720180688941257,
+            "y_m": 0.1329361279284678,
+            "z_m": -0.0007960011780750134,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022451190497889554,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09817540218752653,
+            "y_m": 0.1318352533332584,
+            "z_m": -0.0007147748041610744,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021187753534136888,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.09932717382592444,
+            "y_m": 0.13092259393507405,
+            "z_m": -0.000632243834667161,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019881708260563067,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1006217002690092,
+            "y_m": 0.13022692324557644,
+            "z_m": -0.0005529951110385016,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018603276097645877,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10201549700227475,
+            "y_m": 0.12976036064316054,
+            "z_m": -0.0004812920693232075,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00174226784658631,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10346576306042592,
+            "y_m": 0.1295199499924567,
+            "z_m": -0.0004172734872737887,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016346120386058049,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10493580180944007,
+            "y_m": 0.1294929338788669,
+            "z_m": -0.0003536805872567024,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015251811582089553,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10639652727335813,
+            "y_m": 0.1296620068569069,
+            "z_m": -0.00029045378069783286,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014133981345285237,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10782568307628117,
+            "y_m": 0.1300087900657846,
+            "z_m": -0.0002280070690540024,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012993246856098518,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10920636207192443,
+            "y_m": 0.13051555427271114,
+            "z_m": -0.0001669042779079296,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001183022529498281,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11052564212693365,
+            "y_m": 0.13116582190102788,
+            "z_m": -0.00010799302470359158,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010645533842391541,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11177358149229225,
+            "y_m": 0.1319444130156055,
+            "z_m": -5.279045349325268e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0009439789678778119,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1129425587945171,
+            "y_m": 0.13283728482606139,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11402686567164179,
+            "y_m": 0.1338313432835821,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1156485224689857,
+            "y_m": 0.1353180272552547,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11697533257590345,
+            "y_m": 0.13653440505025957,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 3,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.11418839225137595,
+            "y_m": 0.1571374394160039,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.11408339997454875,
+            "y_m": 0.15519026797470586,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.11402686567164179,
+            "y_m": 0.15414179104477616,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11402686567164179,
+            "y_m": 0.15414179104477616,
+            "z_m": -0.00011154923228766915,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010719402985074624,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11397404012250831,
+            "y_m": 0.15316209612099727,
+            "z_m": -0.00020556835081982636,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012572353359731948,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1139246001233547,
+            "y_m": 0.15218222459665692,
+            "z_m": -0.0003026339903172774,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001435194926591532,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11387884639476982,
+            "y_m": 0.151202174126906,
+            "z_m": -0.00039932460929359453,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016039964593359728,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11383709974637272,
+            "y_m": 0.1502219449074016,
+            "z_m": -0.0004930610913363202,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017618173231800178,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11379970353962027,
+            "y_m": 0.14924154020963262,
+            "z_m": -0.0005816396050913208,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001906834907097167,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11376702649719811,
+            "y_m": 0.1482609670313665,
+            "z_m": -0.0006630642599383228,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020372266000609194,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11373946592120451,
+            "y_m": 0.14728023689013045,
+            "z_m": -0.0007354754524385961,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021511697910447753,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1137174513952975,
+            "y_m": 0.14629936679528163,
+            "z_m": -0.0007971177238609531,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002246841869022235,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11370144906204425,
+            "y_m": 0.14531838044421033,
+            "z_m": -0.0008463272415806697,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023224202229667978,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11369196658671571,
+            "y_m": 0.1443373097014159,
+            "z_m": -0.000881530887079117,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023760822418519645,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11368955894376538,
+            "y_m": 0.14335619643672126,
+            "z_m": -0.0009012537108787291,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024060053146512327,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11369483519358553,
+            "y_m": 0.14237509482235533,
+            "z_m": -0.0009048430685243789,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024114403957356074,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11370846645658562,
+            "y_m": 0.14139407422026629,
+            "z_m": -0.0009007413796603519,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002405229267377398,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11373119534141306,
+            "y_m": 0.14041322283405364,
+            "z_m": -0.0008920514702858625,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023920562149253722,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11376384714703351,
+            "y_m": 0.13943265235894664,
+            "z_m": -0.0008791664562950992,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023724882729211083,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11380734323788436,
+            "y_m": 0.1384525039448435,
+            "z_m": -0.0008624861303014266,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002347092475906183,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1138627170915707,
+            "y_m": 0.13747295590136857,
+            "z_m": -0.0008424147620998017,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002316435858422174,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11393113364430467,
+            "y_m": 0.13649423373426783,
+            "z_m": -0.0008193591125299153,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00228108545501066,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11401391271518792,
+            "y_m": 0.1355166233302529,
+            "z_m": -0.0007937266157341736,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002241608300213219,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11411255747972839,
+            "y_m": 0.1345404884336657,
+            "z_m": -0.0007659236954224925,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002198571428571428,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1142287891840584,
+            "y_m": 0.1335662940292237,
+            "z_m": -0.0007363541892054018,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021525418746268653,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11436458953048292,
+            "y_m": 0.132594637928875,
+            "z_m": -0.0007054178622168501,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021040866729211084,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11452225238115678,
+            "y_m": 0.13162629385732671,
+            "z_m": -0.000673508997821991,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002053772857995735,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11470444652005458,
+            "y_m": 0.13066227078217113,
+            "z_m": -0.0006386553030363427,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019984047351812363,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11491429096213913,
+            "y_m": 0.12970389533075571,
+            "z_m": -0.0005939083470163231,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019266486140724942,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11515559678646255,
+            "y_m": 0.12875298577791783,
+            "z_m": -0.0005398264758287628,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018388265142857134,
+            "v_cap_mps": 0.030062983844636456,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11573068728793896,
+            "y_m": 0.1279639642015979,
+            "z_m": -0.00047765642641456004,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017362142635394453,
+            "v_cap_mps": 0.031052717971529923,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1165443018785498,
+            "y_m": 0.1274253098125392,
+            "z_m": -0.0004087435997708482,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016200876895522385,
+            "v_cap_mps": 0.03155212570263151,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11749323569908285,
+            "y_m": 0.12719324520433734,
+            "z_m": -0.00033456189647056676,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014917226200426438,
+            "v_cap_mps": 0.03442892051206108,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11847042283057174,
+            "y_m": 0.12724198588608265,
+            "z_m": -0.0002567769806202332,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001352394882729211,
+            "v_cap_mps": 0.038706728191198816,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11941198296887966,
+            "y_m": 0.12751174222891054,
+            "z_m": -0.00017738901712116038,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00120338030533049,
+            "v_cap_mps": 0.043525594826410996,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12029003717312155,
+            "y_m": 0.1279470768575192,
+            "z_m": -9.91176054770787e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001045954715565032,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12109548637323023,
+            "y_m": 0.12850604092331802,
+            "z_m": -2.69858075289988e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008813939411513858,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12182768063791209,
+            "y_m": 0.12915834598110973,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12248955223880598,
+            "y_m": 0.12988208955223882,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12397424385996644,
+            "y_m": 0.13150557062390425,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.12518899155000682,
+            "y_m": 0.13283387331890323,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 4,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.09844521386607734,
+            "y_m": 0.15984191803258377,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.09977209350984349,
+            "y_m": 0.16127086534125507,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.10048656716417911,
+            "y_m": 0.1620402985074627,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10048656716417911,
+            "y_m": 0.1620402985074627,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10069611940298508,
+            "y_m": 0.16226597014925376,
+            "z_m": -4.692979246513626e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.000930274168748096,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10090567164179104,
+            "y_m": 0.16249164179104478,
+            "z_m": -0.00010052621666234972,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010489226463600363,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10111522388059702,
+            "y_m": 0.16271731343283583,
+            "z_m": -0.00015513018713042895,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0011599306585440144,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10132477611940298,
+            "y_m": 0.16294298507462687,
+            "z_m": -0.0002087948236533213,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012633282071276269,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10153432835820896,
+            "y_m": 0.1631686567164179,
+            "z_m": -0.0002604725742812821,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013591452939384708,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10174388059701492,
+            "y_m": 0.16339432835820897,
+            "z_m": -0.0003094934305790816,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014474119208041426,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1019534328358209,
+            "y_m": 0.16362000000000002,
+            "z_m": -0.00035538931041824277,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015281580895522386,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10216298507462687,
+            "y_m": 0.16384567164179106,
+            "z_m": -0.00039781593121779183,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016014138020103564,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10237253731343285,
+            "y_m": 0.16407134328358208,
+            "z_m": -0.0004365120888954696,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016672090600060917,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10258208955223881,
+            "y_m": 0.16429701492537313,
+            "z_m": -0.00047127610997023655,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017255738653670421,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10279164179104479,
+            "y_m": 0.16452268656716418,
+            "z_m": -0.0005019512014330096,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017765382199208036,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10300119402985074,
+            "y_m": 0.16474835820895523,
+            "z_m": -0.0005284158381563394,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018201321254949741,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10321074626865671,
+            "y_m": 0.16497402985074627,
+            "z_m": -0.0005505772066128555,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018563855839171487,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10342029850746268,
+            "y_m": 0.16519970149253732,
+            "z_m": -0.0005683666119188214,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018853285970149255,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10362985074626864,
+            "y_m": 0.16542537313432837,
+            "z_m": -0.0005817362110889824,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019069911666158995,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10383940298507463,
+            "y_m": 0.16565104477611942,
+            "z_m": -0.0005906566857784633,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019214032945476698,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1040489552238806,
+            "y_m": 0.16587671641791044,
+            "z_m": -0.0005951156138309018,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019285949826378308,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10425850746268657,
+            "y_m": 0.1661023880597015,
+            "z_m": -0.0005950621048185191,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019285087273834902,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10446805970149253,
+            "y_m": 0.16632805970149256,
+            "z_m": -0.0005901896153320644,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001920649498629302,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10467761194029852,
+            "y_m": 0.16655373134328358,
+            "z_m": -0.0005804805209275539,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019049597928723725,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10488716417910449,
+            "y_m": 0.16677940298507463,
+            "z_m": -0.0005659898532889714,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018814696119402981,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10509671641791045,
+            "y_m": 0.16700507462686567,
+            "z_m": -0.0005467918771451063,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018502089576606757,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10530626865671641,
+            "y_m": 0.16723074626865672,
+            "z_m": -0.0005229816063732215,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018112078318611024,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10551582089552239,
+            "y_m": 0.16745641791044777,
+            "z_m": -0.000494677140204622,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017644962363691742,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10572537313432835,
+            "y_m": 0.16768208955223882,
+            "z_m": -0.0004620230966578412,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001710104173012488,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10593492537313433,
+            "y_m": 0.16790776119402986,
+            "z_m": -0.00042519560195913066,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016480616436186412,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10614447761194029,
+            "y_m": 0.16813343283582088,
+            "z_m": -0.0003844096112248321,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00157839865001523,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10635402985074627,
+            "y_m": 0.16835910447761193,
+            "z_m": -0.0003399299256946048,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015011451940298507,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10656358208955224,
+            "y_m": 0.16858477611940298,
+            "z_m": -0.00029208845730801597,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014163312774901002,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10677313432835821,
+            "y_m": 0.16881044776119405,
+            "z_m": -0.00024131290078993668,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013239869022235757,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10698268656716417,
+            "y_m": 0.1690361194029851,
+            "z_m": -0.00018817843757429594,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001224142070057874,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10719223880597015,
+            "y_m": 0.16926179104477612,
+            "z_m": -0.00013351296164876492,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0011168267828205905,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10740179104477612,
+            "y_m": 0.16948746268656717,
+            "z_m": -7.865707203117465e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010020710423393237,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10761134328358209,
+            "y_m": 0.1697131343283582,
+            "z_m": -2.6405924517670555e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.000879904850441669,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10782089552238806,
+            "y_m": 0.16993880597014924,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10931788794099609,
+            "y_m": 0.17155095165172707,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1105426999198572,
+            "y_m": 0.1728699799366544,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 5,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.10569957517882841,
+            "y_m": 0.17206012631370887,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.1070784334021422,
+            "y_m": 0.1706812680903951,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.10782089552238806,
+            "y_m": 0.16993880597014924,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10782089552238806,
+            "y_m": 0.16993880597014924,
+            "z_m": -1.7949050154564946e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085755223880597,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10804656716417911,
+            "y_m": 0.1697131343283582,
+            "z_m": -8.037038235615461e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001005806269875114,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10827223880597014,
+            "y_m": 0.16948746268656717,
+            "z_m": -0.0001472753625532593,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00114437971123972,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10849791044776119,
+            "y_m": 0.16926179104477612,
+            "z_m": -0.000214140775470097,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012733925702101735,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10872358208955224,
+            "y_m": 0.1690361194029851,
+            "z_m": -0.0002791046269341653,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013929648540968623,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10894925373134327,
+            "y_m": 0.16881044776119405,
+            "z_m": -0.00034111170013189355,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001503216570210173,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10917492537313433,
+            "y_m": 0.16858477611940298,
+            "z_m": -0.0003994831212931569,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016042677258604932,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10940059701492538,
+            "y_m": 0.16835910447761193,
+            "z_m": -0.00045375294818127295,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016962383283582083,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1096262686567164,
+            "y_m": 0.16813343283582088,
+            "z_m": -0.000503590489695019,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017792483850137067,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.10985194029850746,
+            "y_m": 0.16790776119402986,
+            "z_m": -0.000548757982213657,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018534179031373735,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11007761194029851,
+            "y_m": 0.16768208955223882,
+            "z_m": -0.0005890852879386156,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019188668900395978,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11030328358208955,
+            "y_m": 0.16745641791044777,
+            "z_m": -0.0006244537179618646,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001975715353030764,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1105289552238806,
+            "y_m": 0.16723074626865672,
+            "z_m": -0.0006547851543719183,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020240832994212602,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11075462686567164,
+            "y_m": 0.16700507462686567,
+            "z_m": -0.0006800344491284265,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002064090736521474,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11098029850746267,
+            "y_m": 0.16677940298507463,
+            "z_m": -0.0007001839563663427,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002095857671641791,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11120597014925374,
+            "y_m": 0.16655373134328358,
+            "z_m": -0.0007152395167091992,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002119504112092598,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11143164179104478,
+            "y_m": 0.16632805970149256,
+            "z_m": -0.0007252274704628263,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021351500651842817,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11165731343283582,
+            "y_m": 0.1661023880597015,
+            "z_m": -0.000730192428934158,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021429155382272306,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11188298507462686,
+            "y_m": 0.16587671641791044,
+            "z_m": -0.0007299717273723468,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002142570517209869,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1121086567164179,
+            "y_m": 0.16565104477611942,
+            "z_m": -0.000723301044108633,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002132134881510813,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11233432835820895,
+            "y_m": 0.16542537313432837,
+            "z_m": -0.0007100606442688335,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002111378617118489,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11256000000000001,
+            "y_m": 0.16519970149253732,
+            "z_m": -0.0006903820440400972,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002080421731343283,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11278567164179105,
+            "y_m": 0.16497402985074627,
+            "z_m": -0.0006644248631638176,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020393842314955827,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11301134328358207,
+            "y_m": 0.16474835820895523,
+            "z_m": -0.0006323786177558948,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001988386124885775,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11323701492537314,
+            "y_m": 0.16452268656716418,
+            "z_m": -0.0005944657996082719,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019275474188242456,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11346268656716417,
+            "y_m": 0.16429701492537313,
+            "z_m": -0.0005509466791789502,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018569881206213826,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11368835820895522,
+            "y_m": 0.16407134328358208,
+            "z_m": -0.0005021265851058026,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001776828237587572,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11391402985074628,
+            "y_m": 0.16384567164179106,
+            "z_m": -0.00044836697936254577,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016871877770332012,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1141397014925373,
+            "y_m": 0.16362000000000002,
+            "z_m": -0.0003901027453071989,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015881867462686568,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11436537313432836,
+            "y_m": 0.16339432835820897,
+            "z_m": -0.00032787042750052653,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001479945152604325,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11459104477611941,
+            "y_m": 0.1631686567164179,
+            "z_m": -0.00026235762353977733,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001362583003350594,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11481671641791044,
+            "y_m": 0.16294298507462687,
+            "z_m": -0.0001944985463166575,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012362203058178495,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1150423880597015,
+            "y_m": 0.16271731343283583,
+            "z_m": -0.00012569027809966664,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0011009770673164787,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11526805970149254,
+            "y_m": 0.16249164179104478,
+            "z_m": -5.843922852143795e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0009569732951568687,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11549373134328357,
+            "y_m": 0.16226597014925376,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11571940298507463,
+            "y_m": 0.1620402985074627,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11727503790368508,
+            "y_m": 0.16048466358885236,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.11854783010982091,
+            "y_m": 0.1592118713827166,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 6,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15601343283582092,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1540634328358209,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15301343283582092,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15301343283582092,
+            "z_m": -0.00011154923228766915,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010719402985074624,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1523041791044782,
+            "z_m": -0.00021022775804857173,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012660296216874805,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15159492537313454,
+            "z_m": -0.00031207313479785794,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014519959500456899,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15088567164179154,
+            "z_m": -0.0004133968734287682,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016280166725555886,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.15017641791044756,
+            "z_m": -0.0005114774663863669,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017922691781906788,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14946716417910455,
+            "z_m": -0.0006040189599481002,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019429308559244587,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14875791044776113,
+            "z_m": -0.0006889596848639444,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020781790947304287,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14804865671641773,
+            "z_m": -0.0007643904202926052,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021961912835820893,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14733940298507497,
+            "z_m": -0.0008285171696772654,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022951448114529385,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14663014925373097,
+            "z_m": -0.0008796458447273544,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023732170673164783,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14592089552238832,
+            "z_m": -0.0009161797264056882,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024285854401462077,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14521164179104462,
+            "z_m": -0.0009366259633500211,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002459427318915625,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14450238805970153,
+            "z_m": -0.0009402960407864081,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024649526554980194,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14379313432835786,
+            "z_m": -0.0009353649389703351,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002457528085574528,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14308388059701502,
+            "z_m": -0.0009249681679321532,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024418547778753286,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14237462686567148,
+            "z_m": -0.0009096374653666422,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024186951317840565,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14166537313432828,
+            "z_m": -0.0008899129925228912,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023888115466843447,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14095611940298505,
+            "z_m": -0.0008663399570835376,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023529664219598284,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.14024686567164144,
+            "z_m": -0.0008394655795425695,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00231192215699414,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1395376119402988,
+            "z_m": -0.000809836329589598,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022664411511709157,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13882835820895537,
+            "z_m": -0.0007779953793027256,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022172858038737877,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13811910447761236,
+            "z_m": -0.0007444802366652562,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021652185144863906,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1374098507462684,
+            "z_m": -0.0007098205379702352,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021110016823923596,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13670059701492493,
+            "z_m": -0.0006745359926479932,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002055397706975327,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13599134328358214,
+            "z_m": -0.0006371594783858904,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019960185015857083,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13528208955223875,
+            "z_m": -0.0005919444576415664,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019234811417104148,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13457283582089558,
+            "z_m": -0.0005392962595182075,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018379591673326038,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13386358208955265,
+            "z_m": -0.0004801803491137149,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017404174901721882,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13315432835820934,
+            "z_m": -0.0004156323255985341,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016318210219490776,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13244507462686522,
+            "z_m": -0.0003467787275107365,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015131346743831858,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13173582089552258,
+            "z_m": -0.0002748779250570747,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001385323359194424,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.131026567164179,
+            "z_m": -0.00020140499162129752,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012493519881027035,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.13031731343283623,
+            "z_m": -0.00012825307179878384,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001106185472827937,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.12960805970149258,
+            "z_m": -5.8358397890477645e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0009567887250900357,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.12889880597014966,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.128189552238806,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.12598955223880598,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.12418955223880598,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 7,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.14162072330639694,
+            "y_m": 0.146058614762038,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.14275396957514938,
+            "y_m": 0.1476455151667133,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1485,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14336417910447763,
+            "y_m": 0.1485,
+            "z_m": -1.7949050154564946e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085755223880597,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14400043834968376,
+            "y_m": 0.14939096261027845,
+            "z_m": -0.00011948221796668507,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010882934375353551,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1446966232800121,
+            "y_m": 0.1502358668358401,
+            "z_m": -0.00023466809337951083,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001311697046429659,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14545595330288763,
+            "y_m": 0.15102441832441207,
+            "z_m": -0.0003523294141419726,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015228256218615375,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14628118038064644,
+            "y_m": 0.15174358457468282,
+            "z_m": -0.0004659898948344308,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001716741720203646,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14717390392408983,
+            "y_m": 0.1523768058718104,
+            "z_m": -0.0005703258722938529,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018885078978286404,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14813332003577237,
+            "y_m": 0.1529031679429645,
+            "z_m": -0.0006605178306759463,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002033186711109177,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.14915408170629615,
+            "y_m": 0.15329692655946678,
+            "z_m": -0.0007320639961967607,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021458407164179102,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15022307511300673,
+            "y_m": 0.1535283602131293,
+            "z_m": -0.0007807386173549277,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022215324701274964,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15131577795617845,
+            "y_m": 0.1535676765252057,
+            "z_m": -0.0008035109563810111,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022566996123754403,
+            "v_cap_mps": 0.044206440589123486,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1523949271147061,
+            "y_m": 0.15339335372541707,
+            "z_m": -0.0008172905858152749,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022779066185109435,
+            "v_cap_mps": 0.043186029740150886,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1534157490302544,
+            "y_m": 0.15300251216665978,
+            "z_m": -0.0008296889722089825,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002296942063791827,
+            "v_cap_mps": 0.04364525982841555,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15433804644830132,
+            "y_m": 0.1524154418713273,
+            "z_m": -0.0008406066230227465,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023136687970062224,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15513720690440472,
+            "y_m": 0.15166884769344718,
+            "z_m": -0.0008499447148487718,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023279496669422564,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15580629852802735,
+            "y_m": 0.15080330418857704,
+            "z_m": -0.0008576052942196865,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023396475223880597,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15635082513414658,
+            "y_m": 0.1498541065372039,
+            "z_m": -0.0008634914919045695,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023486252121317605,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1567822568831801,
+            "y_m": 0.14884821795038108,
+            "z_m": -0.0008675077530698213,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00235474558496149,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15707483872529332,
+            "y_m": 0.14779432094987627,
+            "z_m": -0.0008695600861078071,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023578714896653756,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15731057579799074,
+            "y_m": 0.14672500337710068,
+            "z_m": -0.0008684813011757104,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002356228532439841,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15752157696496097,
+            "y_m": 0.14565052901101597,
+            "z_m": -0.0008582332736913201,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023406057625785723,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.157708858407411,
+            "y_m": 0.14457166520582937,
+            "z_m": -0.0008389576755904438,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023111445739761303,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15787355031622644,
+            "y_m": 0.14348912056912078,
+            "z_m": -0.0008119585061512828,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002269706898236092,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1580168820393993,
+            "y_m": 0.14240353907673817,
+            "z_m": -0.0007785565248095917,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022181546669620355,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1581401672440298,
+            "y_m": 0.14131549649784078,
+            "z_m": -0.0007400755634568536,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021583498117575383,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15824478964014327,
+            "y_m": 0.14022549897407655,
+            "z_m": -0.0006978303826620058,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020921542642261784,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15833218969762797,
+            "y_m": 0.13913398352120512,
+            "z_m": -0.000653115681855249,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020214299559715336,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15840385266527737,
+            "y_m": 0.13804132017764617,
+            "z_m": -0.0006071960565410144,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0019480388185971807,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15846129808335643,
+            "y_m": 0.13694781550918889,
+            "z_m": -0.0005571893371897955,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001867159535679672,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15850607087608623,
+            "y_m": 0.13585371718673123,
+            "z_m": -0.0004946430372909655,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017644397177747624,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15853973402231022,
+            "y_m": 0.1347592193781641,
+            "z_m": -0.0004211724880893136,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016412362278403897,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15856386273283313,
+            "y_m": 0.13366446873016902,
+            "z_m": -0.00033907783803864463,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014996510121009054,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15858004001078985,
+            "y_m": 0.13256957075535528,
+            "z_m": -0.00025098514822196233,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013417860167806608,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15858985343476503,
+            "y_m": 0.13147459648057838,
+            "z_m": -0.00016011759931985035,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001169743188104007,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859489298038043,
+            "y_m": 0.13037958925024679,
+            "z_m": -7.118076623931774e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0009856244722952952,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859674968161874,
+            "y_m": 0.12928457161188717,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859701492537312,
+            "y_m": 0.128189552238806,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859754782575539,
+            "y_m": 0.12598955230334755,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859798383515908,
+            "y_m": 0.12418955235615425,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      },
+      {
+        "stroke_id": 8,
+        "kind": "calligraphy",
+        "waypoints": [
+          {
+            "x_m": 0.15671297472552814,
+            "y_m": 0.14616539242583082,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.15793760085542738,
+            "y_m": 0.14768288734904078,
+            "z_m": 0.0015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.0225,
+            "is_contact": false
+          },
+          {
+            "x_m": 0.15859701492537312,
+            "y_m": 0.1485,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.02025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.15859701492537312,
+            "y_m": 0.1485,
+            "z_m": -1.7949050154564946e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085755223880597,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1594459829872577,
+            "y_m": 0.14955199839561095,
+            "z_m": -0.00011780912102021712,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0010848584130158493,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1603736416359265,
+            "y_m": 0.15053518606037536,
+            "z_m": -0.00023076571300785582,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0013044551520791535,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16138475880900208,
+            "y_m": 0.15143212484572446,
+            "z_m": -0.00034610924483837824,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015119642582583214,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16248307697990383,
+            "y_m": 0.15221953917556028,
+            "z_m": -0.0004577875757453446,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0017030075338157905,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1636694030755992,
+            "y_m": 0.15286616810593426,
+            "z_m": -0.0005609057920849428,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018732067810140007,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16493765590912765,
+            "y_m": 0.15333066949195517,
+            "z_m": -0.0006510740859287208,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002018183802115391,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16626767755644195,
+            "y_m": 0.15356184121287736,
+            "z_m": -0.0007242117237435276,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002133560399382398,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16761572505671937,
+            "y_m": 0.15350676236822472,
+            "z_m": -0.0007764925346271502,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002214958375077462,
+            "v_cap_mps": 0.04438606218263023,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.16891145972755367,
+            "y_m": 0.15313269391871598,
+            "z_m": -0.0008051561777965987,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002259234477380864,
+            "v_cap_mps": 0.043743557352491025,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17007633385717005,
+            "y_m": 0.152452710976529,
+            "z_m": -0.0008253217415714238,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0022902418834749544,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17105681981516832,
+            "y_m": 0.15152538100706148,
+            "z_m": -0.0008437081522555516,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023184146341340447,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1718391109578309,
+            "y_m": 0.1504246965129363,
+            "z_m": -0.0008601007747592257,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023434547801737264,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17243706356231742,
+            "y_m": 0.14921325314055864,
+            "z_m": -0.0008742853785460928,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023650643724095915,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17284085180267247,
+            "y_m": 0.1479253735894341,
+            "z_m": -0.0008860487627815944,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0023829454616572303,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17313108902205684,
+            "y_m": 0.14660481123672828,
+            "z_m": -0.0008951794268046046,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002396800098732236,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17338644655637844,
+            "y_m": 0.14527704949457593,
+            "z_m": -0.0009014682955692182,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002406330334450198,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1736126657269024,
+            "y_m": 0.14394400304836305,
+            "z_m": -0.0009047095119972266,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002411238219626707,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17381541651815935,
+            "y_m": 0.14260717735354456,
+            "z_m": -0.0009033624750967292,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0024091988425220833,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1740003013538898,
+            "y_m": 0.1412677575221629,
+            "z_m": -0.0008899477352743566,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002388864270484313,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17417288552542712,
+            "y_m": 0.13992669293464433,
+            "z_m": -0.0008648860356468339,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002350750837648492,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1743387477318535,
+            "y_m": 0.13858477802227792,
+            "z_m": -0.0008300693413382577,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002297525373134328,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1745035459886292,
+            "y_m": 0.13724273165360126,
+            "z_m": -0.0007874125427367973,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.002231854706061529,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17467309544068396,
+            "y_m": 0.13590127903782265,
+            "z_m": -0.0007388295590925542,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0021564056655498016,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17485345511952397,
+            "y_m": 0.13456124131777825,
+            "z_m": -0.0006862121487515422,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0020738450807188543,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17505102012299414,
+            "y_m": 0.1332236392263842,
+            "z_m": -0.0006314106587509859,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001986839780688394,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17527261363269042,
+            "y_m": 0.13188981829795704,
+            "z_m": -0.0005762163685365947,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018980565945781293,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17552556894777857,
+            "y_m": 0.13056160381096507,
+            "z_m": -0.0005184206702666495,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0018037069582698749,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.1758177844149076,
+            "y_m": 0.12924149296832343,
+            "z_m": -0.0004501512313555733,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0016901878208955222,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17621517210779014,
+            "y_m": 0.12795639860751762,
+            "z_m": -0.0003728740760503933,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0015584986877855618,
+            "v_cap_mps": 0.030296545566400455,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17718629265648037,
+            "y_m": 0.12704334933103076,
+            "z_m": -0.0002887544360192819,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0014103463295766067,
+            "v_cap_mps": 0.027734031605899094,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17850683477024218,
+            "y_m": 0.12685957844502124,
+            "z_m": -0.00020039585495066804,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0012474375169052694,
+            "v_cap_mps": 0.03243493257417845,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.17978821391260477,
+            "y_m": 0.12727171761300315,
+            "z_m": -0.0001113266595898031,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.001071479020408163,
+            "v_cap_mps": 0.043291141437997505,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.18092946412867458,
+            "y_m": 0.12799297344629368,
+            "z_m": -2.807483438619314e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008841776107219007,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.18194506028316298,
+            "y_m": 0.12888421440893086,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.18285671641791043,
+            "y_m": 0.12988208955223882,
+            "z_m": -1.5211368004342237e-05,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.00085,
+            "v_cap_mps": 0.045,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.18434059960570426,
+            "y_m": 0.13150630957581408,
+            "z_m": 0.0,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0008,
+            "v_cap_mps": 0.05175,
+            "is_contact": true
+          },
+          {
+            "x_m": 0.18555468585026283,
+            "y_m": 0.1328352168678302,
+            "z_m": 0.015,
+            "pitch_offset_rad": 0.0,
+            "width_target_m": 0.0,
+            "v_cap_mps": 0.12,
+            "is_contact": false
+          }
+        ]
+      }
+    ]
+  }
+}

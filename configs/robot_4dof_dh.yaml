@@ -1,0 +1,182 @@
+# SI model estimates: homogeneous STL solids, density 2700 kg/m^3.
+# COM tensors in proximal CAD frames. Rate limits are simulation settings.
+name: cobot_4dof_ur5_style
+flange_to_tcp_x_m: 0.055
+q_home_deg:
+- 0
+- 45
+- -90
+- -45
+links:
+- joint_name: joint_1
+  a_m: 0
+  d_m: 0.12
+  alpha_deg: 90
+  q_min_deg: -165
+  q_max_deg: 165
+  dq_max_radps: 2.5
+  ddq_max_radps2: 8.0
+  mesh:
+    rel_path: assets/meshes/link1_shoulder.stl
+    scale_xyz:
+    - 0.001
+    - 0.001
+    - 0.001
+    sha256: d32f0bfdf5de45217131355feb86ba4fd86470af53d44ec8af0da90620fc99d8
+    bbox_min_mm:
+    - -38.983612
+    - -39.0
+    - -48.5
+    bbox_max_mm:
+    - 38.983612
+    - 36.0
+    - 30.995579
+  inertial:
+    mass_kg: 0.872128471
+    com_xyz_m:
+    - -8.74e-08
+    - -0.0008071222
+    - -0.0109407035
+    ixx_iyy_izz_ixy_ixz_iyz:
+    - 0.000761906858
+    - 0.000661931265
+    - 0.000615371526
+    - 2.22e-10
+    - -6.0e-10
+    - 6.53447e-06
+- joint_name: joint_2
+  a_m: 0.25
+  d_m: 0.0
+  alpha_deg: 0
+  q_min_deg: -15
+  q_max_deg: 135
+  dq_max_radps: 2.5
+  ddq_max_radps2: 8.0
+  mesh:
+    rel_path: assets/meshes/link2_upper_arm.stl
+    scale_xyz:
+    - 0.001
+    - 0.001
+    - 0.001
+    sha256: 0c6bf82ab484f50dc44f5688596d3780e08700def942bd0f7fb28d0c42225971
+    bbox_min_mm:
+    - -28.952703
+    - 37.5
+    - -28.988174
+    bbox_max_mm:
+    - 275.0
+    - 81.0
+    - 28.988174
+  inertial:
+    mass_kg: 1.10043688
+    com_xyz_m:
+    - 0.1165230045
+    - 0.0582898095
+    - -2.4e-09
+    ixx_iyy_izz_ixy_ixz_iyz:
+    - 0.000274334586
+    - 0.010256612663
+    - 0.010236902604
+    - 2.3564705e-05
+    - 3.22e-10
+    - -2.0e-12
+- joint_name: joint_3
+  a_m: 0.22
+  d_m: 0.0
+  alpha_deg: 0
+  q_min_deg: -155
+  q_max_deg: -10
+  dq_max_radps: 2.5
+  ddq_max_radps2: 8.0
+  mesh:
+    rel_path: assets/meshes/link3_forearm.stl
+    scale_xyz:
+    - 0.001
+    - 0.001
+    - 0.001
+    sha256: 75cc476119ad48b49ea8da04ecb42b09ba76a050ac9ee234c60fe92485558431
+    bbox_min_mm:
+    - -23.95785
+    - 4.8
+    - -23.98946
+    bbox_max_mm:
+    - 238.458694
+    - 36.0
+    - 23.98946
+  inertial:
+    mass_kg: 0.486638976
+    com_xyz_m:
+    - 0.0923176454
+    - 0.0218070145
+    - -1.7e-09
+    ixx_iyy_izz_ixy_ixz_iyz:
+    - 6.6050881e-05
+    - 0.003228269338
+    - 0.003216594368
+    - -2.8477284e-05
+    - 9.5e-11
+    - -9.0e-12
+- joint_name: joint_4
+  a_m: 0.055
+  d_m: 0.0
+  alpha_deg: 0
+  q_min_deg: -120
+  q_max_deg: 120
+  dq_max_radps: 2.5
+  ddq_max_radps2: 8.0
+  mesh:
+    rel_path: assets/meshes/link4_wrist_brush.stl
+    scale_xyz:
+    - 0.001
+    - 0.001
+    - 0.001
+    sha256: 710e6c65f745a357cbe478ef2b30861a43709cb4191ddfeda182992f276af1a6
+    bbox_min_mm:
+    - -17.5
+    - -13.0
+    - -17.5
+    bbox_max_mm:
+    - 110.0
+    - 10.0
+    - 17.5
+  inertial:
+    mass_kg: 0.094849764
+    com_xyz_m:
+    - 0.0170612252
+    - -0.0006973216
+    - 1.44e-08
+    ixx_iyy_izz_ixy_ixz_iyz:
+    - 8.213587e-06
+    - 6.674546e-05
+    - 6.4867173e-05
+    - -1.128444e-06
+    - -6.1e-11
+    - -1.0e-12
+base_mesh:
+  rel_path: assets/meshes/base_link.stl
+  scale_xyz:
+  - 0.001
+  - 0.001
+  - 0.001
+  sha256: 0bd90c418d76836a6f8002d96b51029c4b6f859e97e9236de2fdfc8b1758835f
+  bbox_min_mm:
+  - -59.975971
+  - -59.993992
+  - 0.0
+  bbox_max_mm:
+  - 60.0
+  - 59.993992
+  - 70.0
+base_inertial:
+  mass_kg: 1.23846552
+  com_xyz_m:
+  - -2.4e-08
+  - -2.0e-10
+  - 0.0302441076
+  ixx_iyy_izz_ixy_ixz_iyz:
+  - 0.001267343993
+  - 0.001267343961
+  - 0.001434474339
+  - -2.0e-12
+  - -4.05e-10
+  - -3.0e-12

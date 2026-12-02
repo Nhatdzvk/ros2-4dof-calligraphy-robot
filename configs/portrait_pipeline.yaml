@@ -1,0 +1,27 @@
+defaults:
+  detail_preset: balanced
+  max_strokes: 600
+  bilateral_d: 7
+  bilateral_sigma_color: 50.0
+  bilateral_sigma_space: 50.0
+  clahe_clip_limit: 2.0
+  canny_low: 45
+  canny_high: 125
+  hatch_levels: [155, 110, 65]
+  hatch_angles_deg: [45.0, -45.0, 0.0]
+  hatch_spacings_mm: [3.2, 2.4, 1.8]
+  margin_mm: 18.0
+
+presets:
+  fast:
+    detail_preset: fast
+    max_strokes: 240
+    hatch_spacings_mm: [4.2, 3.2, 2.5]
+  balanced:
+    detail_preset: balanced
+    max_strokes: 600
+    hatch_spacings_mm: [3.2, 2.4, 1.8]
+  detailed:
+    detail_preset: detailed
+    max_strokes: 1100
+    hatch_spacings_mm: [2.4, 1.8, 1.4]

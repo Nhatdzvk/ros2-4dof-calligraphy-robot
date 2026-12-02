@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="cobot_4dof_ur5_style">
+  <compiler angle="radian" inertiafromgeom="false" />
+  <option timestep="0.002" gravity="0 0 -9.81">
+    <flag filterparent="disable" />
+  </option>
+  <asset>
+    <mesh name="base_link" file="../meshes/base_link.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link1_shoulder" file="../meshes/link1_shoulder.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link2_upper_arm" file="../meshes/link2_upper_arm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link3_forearm" file="../meshes/link3_forearm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link4_wrist_brush" file="../meshes/link4_wrist_brush.stl" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <geom name="table" type="plane" size="1 1 0.01" />
+    <site name="paper_frame" pos="0.175 -0.1485 0" xyaxes="1 0 0 0 1 0" size="0.001" />
+    <body name="base_link">
+      <inertial pos="-2.4e-08 -2e-10 0.0302441076" mass="1.23846552" fullinertia="0.001267343993 0.001267343961 0.001434474339 -2e-12 -4.05e-10 -3e-12" />
+      <geom type="mesh" mesh="base_link" />
+      <body name="link1_shoulder" pos="0 0 0.12" axisangle="0 0 1 0.0">
+        <joint name="joint_1" axis="0 0 1" limited="true" range="-2.8797932657906 2.8797932657906" />
+        <inertial pos="-8.74e-08 -0.0008071222 -0.0109407035" mass="0.872128471" fullinertia="0.000761906858 0.000661931265 0.000615371526 2.22e-10 -6e-10 6.53447e-06" />
+        <geom type="mesh" mesh="link1_shoulder" />
+        <body name="link2_upper_arm" pos="0 0 0" axisangle="0 -1 0 0.0">
+          <joint name="joint_2" axis="0 -1 0" limited="true" range="-0.26179938779915 2.3561944901923" />
+          <inertial pos="0.1165230045 0.0582898095 -2.4e-09" mass="1.10043688" fullinertia="0.000274334586 0.010256612663 0.010236902604 2.3564705e-05 3.22e-10 -2e-12" />
+          <geom type="mesh" mesh="link2_upper_arm" />
+          <body name="link3_forearm" pos="0.25 0 0" axisangle="0 -1 0 0.0">
+            <joint name="joint_3" axis="0 -1 0" limited="true" range="-2.7052603405912 -0.17453292519943" />
+            <inertial pos="0.0923176454 0.0218070145 -1.7e-09" mass="0.486638976" fullinertia="6.6050881e-05 0.003228269338 0.003216594368 -2.8477284e-05 9.5e-11 -9e-12" />
+            <geom type="mesh" mesh="link3_forearm" />
+            <body name="link4_wrist_brush" pos="0.22 0 0" axisangle="0 -1 0 0.0">
+              <joint name="joint_4" axis="0 -1 0" limited="true" range="-2.0943951023932 2.0943951023932" />
+              <inertial pos="0.0170612252 -0.0006973216 1.44e-08" mass="0.094849764" fullinertia="8.213587e-06 6.674546e-05 6.4867173e-05 -1.128444e-06 -6.1e-11 -1e-12" />
+              <geom type="mesh" mesh="link4_wrist_brush" />
+              <site name="brush_tip" pos="0.11 0 0" size="0.001" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="joint_1_motor" joint="joint_1" ctrllimited="true" ctrlrange="-100 100" />
+    <motor name="joint_2_motor" joint="joint_2" ctrllimited="true" ctrlrange="-100 100" />
+    <motor name="joint_3_motor" joint="joint_3" ctrllimited="true" ctrlrange="-100 100" />
+    <motor name="joint_4_motor" joint="joint_4" ctrllimited="true" ctrlrange="-100 100" />
+  </actuator>
+</mujoco>
