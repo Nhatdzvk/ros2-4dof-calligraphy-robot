@@ -66,7 +66,14 @@ ros2-4dof-calligraphy-robot-main/
 | :--- | :---: | :--- |
 | **Agent 1 (Gemini / Antigravity)** | `[DONE]` | **1. Giữ nguyên từ Giai đoạn 1:** `assets/cad_2d/*`, `assets/cad_3d/*`, `assets/meshes/*.stl`, `configs/robot_4dof_dh.yaml`, `assets/urdf/arm_4dof_calligraphy.urdf`, `scripts/export_and_verify_urdf.py`, `ros2_ws/src/robo_artist_ros2/*`<br/>**2. Đã hoàn thiện & nghiệm thu Giai đoạn 2 (`50/50` tư thế khớp URDF vs MJCF: sai số TCP `2.44e-13 mm`, sai số mô-men trọng lực `8.88e-16 N·m`, `ncon=0` ở tư thế Home):** `assets/mjcf/arm_4dof_calligraphy.xml`, `scripts/convert_urdf_to_mjcf.py`, `scripts/open_mujoco_viewer.py`, `README.md` |
 | **Agent 2 (Claude Code)** | `[STANDBY]` | Chờ giai đoạn điều khiển nâng cao hoặc `@review`. |
-| **Agent 3 (Codex / Kilo / Roo)** | `[STANDBY]` | Chờ kiểm định độc lập `@review`. |
+| **Agent 3 (Codex / Kilo / Roo)** | `[DONE]` | Người dùng trực tiếp giao bổ sung `scripts/brush_demo.py` và `tests/test_brush_demo.py` cho ba bài thử chống sệ, tiếp xúc cọ–giấy và mực. Được cập nhật phân quyền và trạng thái trong `TEAM_SYNC.md`. |
+
+### Phạm vi bổ sung do người dùng duyệt
+
+- `scripts/brush_demo.py` đọc MJCF hiện có và STL của Agent 1, bổ sung tiếp xúc và texture trong bộ nhớ. Giữ nguyên file gốc, tư thế Home, khối lượng và các servo vị trí. Đơn vị SI, trục cọ hướng xuống, lấy lực pháp tuyến của đúng cặp đầu cọ và giấy để tạo mực.
+- Chạy bằng `~/mujoco-env/bin/python scripts/brush_demo.py` để xem mô phỏng, thêm `--headless` để in kết quả JSON. Kiểm thử độc lập bằng `~/mujoco-env/bin/python -m unittest discover -s tests -p test_brush_demo.py`.
+- Đã chạy bằng MuJoCo 3.3.7 ở cả hai chế độ, đạt 6/6 kiểm thử và kiểm chứng lại 50 tư thế URDF–MJCF. Độ sệ Home trong 3 giây là 0,000 mm. Ba nét liên tục có lực trong 100% mẫu đang viết, RMSE XY lần lượt 0,063 / 0,122 / 0,082 mm. Không có va chạm ngoài cặp cọ–giấy. Cửa sổ giữ kết quả đến khi người dùng đóng.
+- Bù `qfrc_bias` và vận tốc đặt qua góc lệnh servo để giữ giới hạn mô-men. Mô hình dùng đầu cầu bán kính 1,5 mm với tiếp xúc mềm và đường cong lực–độ rộng minh họa. Chưa hiệu chuẩn với cọ thật. Trình xem gốc và MJCF trên đĩa không thay đổi.
 
 ## 4.2. Chuẩn Giao tiếp (Interfaces & Contracts Giai đoạn 2)
 
