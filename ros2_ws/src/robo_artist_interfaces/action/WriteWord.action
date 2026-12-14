@@ -1,0 +1,11 @@
+# Built-in Vietnamese centerline sample: Tâm, tam or An
+string word
+---
+bool success
+string message
+uint32 strokes
+string run_id
+---
+float32 progress
+uint32 stroke
+string phase

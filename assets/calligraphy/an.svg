@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 146" fill="none" stroke="#1c1917" stroke-width="2" stroke-linecap="round">
+  <title>An</title>
+  <path id="a" d="M 22 82 C 1 97 9 129 38 105 C 68 80 87 29 112 20
+    C 123 16 95 71 91 93 C 87 119 117 87 129 63"/>
+  <path id="cross" d="M 35 80 C 47 67 74 71 111 62"/>
+  <path id="n" d="M 129 63 C 125 73 119 91 115 101 C 126 82 145 54 155 61
+    C 164 67 137 98 151 101 C 164 104 186 79 200 62"/>
+  <path id="flourish" d="M 62 128 C 90 102 157 131 192 96"/>
+</svg>

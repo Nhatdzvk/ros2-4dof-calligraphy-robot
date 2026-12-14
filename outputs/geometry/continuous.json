@@ -1,0 +1,15 @@
+{
+  "continuous": {
+    "duration_s": 15.746,
+    "draw_duration_s": 11.146,
+    "strokes": 1,
+    "xy_rmse_mm": 0.20471992217821378,
+    "xy_max_mm": 0.29961145467796796,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.5104755360969953,
+    "peak_speed_rad_s": 0.8091406380360978,
+    "peak_accel_rad_s2": 5.067942562431935,
+    "ink_pixels": 19351,
+    "passed": true
+  }
+}

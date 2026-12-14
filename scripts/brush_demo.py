@@ -8,6 +8,11 @@ import xml.etree.ElementTree as ET
 import mujoco as mj
 import numpy as np
 
+if __package__:
+    from .kinematics import Kinematics
+else:
+    from kinematics import Kinematics
+
 
 MODEL = Path(__file__).resolve().parents[1] / "assets/mjcf/arm_4dof_calligraphy.xml"
 PAPER = "a4_paper_sheet"
@@ -44,20 +49,7 @@ def load_model():
 
 def vertical_ik(model, xyz):
     """Elbow-up branch of this 4R arm with q2 + q3 + q4 = -pi/2."""
-    x, y, z = xyz
-    a = model.body("link3_forearm").pos[0]
-    b = model.body("link4_wrist_brush").pos[0]
-    r = np.hypot(x, y)
-    h = z + model.site("brush_tip").pos[0] - model.body("link1_shoulder").pos[2]
-    c = (r*r + h*h - a*a - b*b) / (2*a*b)
-    if not -1 <= c <= 1:
-        raise ValueError(f"Unreachable point {xyz}")
-    elbow = -np.arccos(c)
-    shoulder = np.arctan2(h, r) - np.arctan2(b*np.sin(elbow), a + b*c)
-    q = np.array([np.arctan2(y, x), shoulder, elbow, -np.pi/2 - shoulder - elbow])
-    if np.any(q < model.jnt_range[:, 0]) or np.any(q > model.jnt_range[:, 1]):
-        raise ValueError(f"Joint limit at {xyz}")
-    return q
+    return Kinematics(model).inverse_kinematics(xyz)
 
 
 def trajectory(model, home):
@@ -88,6 +80,7 @@ def trajectory(model, home):
 class Brush:
     def __init__(self):
         m = self.model = load_model()
+        self.arm = Kinematics(m)
         d = self.data = mj.MjData(m)
         mj.mj_resetDataKeyframe(m, d, m.key("home").id)
         mj.mj_forward(m, d)
@@ -146,12 +139,12 @@ class Brush:
         dt = m.opt.timestep
         path = iter(trajectory(m, self.home))
         phase, target = next(path)
-        q = prev = vertical_ik(m, target)
+        q = prev = self.arm.inverse_kinematics(target)
         drift = 0.0
         stats = {f"stroke{i+1}": [] for i in range(len(STROKES))}
         start = time.monotonic()
         for i, (next_phase, next_target) in enumerate(path):
-            nxt = vertical_ik(m, next_target)
+            nxt = self.arm.inverse_kinematics(next_target)
             normal = self.step(q, (nxt - prev) / (2*dt))
             actual = d.site("brush_tip").xpos
             if phase == "hold":
@@ -192,6 +185,11 @@ def main():
     if args.headless:
         print(json.dumps(brush.run(), indent=2))
         return
+    show_simulation(brush, brush.run)
+
+
+def show_simulation(brush, run):
+    """Keep the completed sheet visible until the user closes the window."""
     import mujoco.viewer as viewer
     with viewer.launch_passive(brush.model, brush.data, show_left_ui=False,
                                show_right_ui=False) as window:
@@ -202,12 +200,13 @@ def main():
             window.cam.distance = 0.79
             window.cam.azimuth = 115
             window.cam.elevation = -54
-        result = brush.run(window)
+        result = run(window)
         if result is not None:
             print(json.dumps(result, indent=2), flush=True)
             while window.is_running():
                 brush.refresh(window)
                 time.sleep(0.03)
+        return result
 
 
 if __name__ == "__main__":

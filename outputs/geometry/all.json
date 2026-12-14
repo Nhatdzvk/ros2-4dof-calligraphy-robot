@@ -1,0 +1,112 @@
+{
+  "line": {
+    "duration_s": 8.01,
+    "xy_rmse_mm": 0.056158361329430063,
+    "xy_max_mm": 0.10664266160492594,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.48161130742924935,
+    "peak_speed_rad_s": 0.6909156374870535,
+    "peak_accel_rad_s2": 4.144363417285849,
+    "ink_pixels": 4193,
+    "passed": true
+  },
+  "square": {
+    "duration_s": 18.24,
+    "xy_rmse_mm": 0.18224264086615052,
+    "xy_max_mm": 0.29555287881697656,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.45675139669150816,
+    "peak_speed_rad_s": 0.6645299412894161,
+    "peak_accel_rad_s2": 4.117178468708934,
+    "ink_pixels": 15551,
+    "passed": true
+  },
+  "rectangle": {
+    "duration_s": 37.68,
+    "xy_rmse_mm": 0.18331350416456949,
+    "xy_max_mm": 0.2969369169333775,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.43452089007741773,
+    "peak_speed_rad_s": 0.6028062858240246,
+    "peak_accel_rad_s2": 2.818980030942676,
+    "ink_pixels": 35307,
+    "passed": true
+  },
+  "circle": {
+    "duration_s": 13.168,
+    "xy_rmse_mm": 0.18348904042593203,
+    "xy_max_mm": 0.2930999131077638,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.4392533734604776,
+    "peak_speed_rad_s": 0.25716780851355514,
+    "peak_accel_rad_s2": 1.3826784678445463,
+    "ink_pixels": 9744,
+    "passed": true
+  },
+  "ellipse": {
+    "duration_s": 17.74,
+    "xy_rmse_mm": 0.16775075420977606,
+    "xy_max_mm": 0.2931188705596588,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.4215060518259981,
+    "peak_speed_rad_s": 0.2865833975514629,
+    "peak_accel_rad_s2": 1.2979890873552329,
+    "ink_pixels": 13735,
+    "passed": true
+  },
+  "figure-eight": {
+    "duration_s": 30.718,
+    "xy_rmse_mm": 0.15799849949417188,
+    "xy_max_mm": 0.30313610980306904,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.42699815113176826,
+    "peak_speed_rad_s": 0.37431677112220085,
+    "peak_accel_rad_s2": 2.1729965811647873,
+    "ink_pixels": 19080,
+    "passed": true
+  },
+  "spiral": {
+    "duration_s": 33.322,
+    "xy_rmse_mm": 0.16499383075441168,
+    "xy_max_mm": 0.3042838411406198,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.4281109611138308,
+    "peak_speed_rad_s": 0.3742726979979009,
+    "peak_accel_rad_s2": 2.1729965811647873,
+    "ink_pixels": 25584,
+    "passed": true
+  },
+  "bezier": {
+    "duration_s": 13.222,
+    "xy_rmse_mm": 0.15649246821581284,
+    "xy_max_mm": 0.23921412669301392,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.48991530407340356,
+    "peak_speed_rad_s": 0.7657774478035906,
+    "peak_accel_rad_s2": 4.637655878171751,
+    "ink_pixels": 11761,
+    "passed": true
+  },
+  "pressure": {
+    "duration_s": 25.298,
+    "xy_rmse_mm": 0.08727896661243811,
+    "xy_max_mm": 0.17128178534510868,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.5263514330220556,
+    "peak_speed_rad_s": 0.9296284854353626,
+    "peak_accel_rad_s2": 5.67556244511736,
+    "ink_pixels": 18123,
+    "passed": true
+  },
+  "polyline": {
+    "duration_s": 21.624,
+    "xy_rmse_mm": 0.17811681735130971,
+    "xy_max_mm": 0.28292075429285196,
+    "contact_fraction": 1.0,
+    "mean_force_N": 0.46048826376883284,
+    "peak_speed_rad_s": 0.7741491852233124,
+    "peak_accel_rad_s2": 4.870291321049365,
+    "ink_pixels": 19277,
+    "passed": true
+  }
+}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm chứng quỹ đạo trên giấy A4</title>
+<style>
+*{box-sizing:border-box}body{background:#eef1ef;color:#152927;font:16px/1.55 system-ui,sans-serif;margin:0 auto;max-width:1300px;padding:4vw}
+header{border-top:4px solid #156555;padding-top:18px}strong,a{color:#106152}strong{font-size:13px;letter-spacing:1.3px}h1{font-size:clamp(27px,4vw,48px);line-height:1.15;letter-spacing:-.035em;margin:.5em 0}
+p{max-width:780px;color:#415450}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:16px;margin:28px 0}article{background:white;border-radius:10px;overflow:hidden;border:1px solid #d2ded9}img{display:block;width:100%;border-bottom:1px solid #d2ded9}section{padding:16px}h2{font-size:18px;margin:0}dl{display:grid;grid-template-columns:1fr auto;gap:5px}dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}dt{color:#536560}dl,a{font-size:14px}a{font-weight:600;text-underline-offset:3px}
+</style><header><strong>ROBOT 4R &nbsp; / &nbsp; MUJOCO 3.3.7 &nbsp; / &nbsp; 14.12.2026</strong>
+<h1>Kiểm chứng quỹ đạo trên giấy A4</h1>
+<p>Cả 10 bài đạt yêu cầu. Đầu cọ duy trì tiếp xúc trong 100% thời gian vẽ. Sai số XY và lực được tính trong lúc vẽ. Thời gian tính cả hành trình từ Home và quay về.</p>
+<p>Chọn ảnh để xem vệt mực ở kích thước gốc. Tệp CSV ghi dữ liệu mỗi 2 ms. Lực tiếp xúc và độ rộng nét được mô phỏng, chưa hiệu chuẩn với cọ thật.</p>
+<a href="all.json">Xem số liệu tổng hợp JSON</a></header><main><article><a href="line.png"><img src="line.png" alt="Mực trên giấy A4 — Đường thẳng"></a>
+    <section><h2>Đường thẳng</h2><dl>
+    <dt>RMSE XY</dt><dd>0.056 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.107 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.482 N</dd>
+    <dt>Thời gian</dt><dd>8.01 s</dd></dl>
+    <a href="line.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="square.png"><img src="square.png" alt="Mực trên giấy A4 — Hình vuông"></a>
+    <section><h2>Hình vuông</h2><dl>
+    <dt>RMSE XY</dt><dd>0.182 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.296 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.457 N</dd>
+    <dt>Thời gian</dt><dd>18.24 s</dd></dl>
+    <a href="square.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="rectangle.png"><img src="rectangle.png" alt="Mực trên giấy A4 — Khung A4"></a>
+    <section><h2>Khung A4</h2><dl>
+    <dt>RMSE XY</dt><dd>0.183 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.297 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.435 N</dd>
+    <dt>Thời gian</dt><dd>37.68 s</dd></dl>
+    <a href="rectangle.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="circle.png"><img src="circle.png" alt="Mực trên giấy A4 — Hình tròn"></a>
+    <section><h2>Hình tròn</h2><dl>
+    <dt>RMSE XY</dt><dd>0.183 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.293 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.439 N</dd>
+    <dt>Thời gian</dt><dd>13.17 s</dd></dl>
+    <a href="circle.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="ellipse.png"><img src="ellipse.png" alt="Mực trên giấy A4 — Elip"></a>
+    <section><h2>Elip</h2><dl>
+    <dt>RMSE XY</dt><dd>0.168 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.293 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.422 N</dd>
+    <dt>Thời gian</dt><dd>17.74 s</dd></dl>
+    <a href="ellipse.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="figure-eight.png"><img src="figure-eight.png" alt="Mực trên giấy A4 — Hình số 8"></a>
+    <section><h2>Hình số 8</h2><dl>
+    <dt>RMSE XY</dt><dd>0.158 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.303 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.427 N</dd>
+    <dt>Thời gian</dt><dd>30.72 s</dd></dl>
+    <a href="figure-eight.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="spiral.png"><img src="spiral.png" alt="Mực trên giấy A4 — Xoắn ốc"></a>
+    <section><h2>Xoắn ốc</h2><dl>
+    <dt>RMSE XY</dt><dd>0.165 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.304 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.428 N</dd>
+    <dt>Thời gian</dt><dd>33.32 s</dd></dl>
+    <a href="spiral.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="bezier.png"><img src="bezier.png" alt="Mực trên giấy A4 — Đường Bézier"></a>
+    <section><h2>Đường Bézier</h2><dl>
+    <dt>RMSE XY</dt><dd>0.156 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.239 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.490 N</dd>
+    <dt>Thời gian</dt><dd>13.22 s</dd></dl>
+    <a href="bezier.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="pressure.png"><img src="pressure.png" alt="Mực trên giấy A4 — Nét thanh đậm"></a>
+    <section><h2>Nét thanh đậm</h2><dl>
+    <dt>RMSE XY</dt><dd>0.087 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.171 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.526 N</dd>
+    <dt>Thời gian</dt><dd>25.30 s</dd></dl>
+    <a href="pressure.csv" download>Tải dữ liệu CSV ↓</a></section></article><article><a href="polyline.png"><img src="polyline.png" alt="Mực trên giấy A4 — Đường gấp khúc"></a>
+    <section><h2>Đường gấp khúc</h2><dl>
+    <dt>RMSE XY</dt><dd>0.178 mm</dd>
+    <dt>Sai số lớn nhất</dt><dd>0.283 mm</dd>
+    <dt>Lực trung bình</dt><dd>0.460 N</dd>
+    <dt>Thời gian</dt><dd>21.62 s</dd></dl>
+    <a href="polyline.csv" download>Tải dữ liệu CSV ↓</a></section></article></main></html>

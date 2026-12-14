@@ -68,6 +68,73 @@ ros2-4dof-calligraphy-robot-main/
 | **Agent 2 (Claude Code)** | `[STANDBY]` | Chờ giai đoạn điều khiển nâng cao hoặc `@review`. |
 | **Agent 3 (Codex / Kilo / Roo)** | `[DONE]` | Người dùng trực tiếp giao bổ sung `scripts/brush_demo.py` và `tests/test_brush_demo.py` cho ba bài thử chống sệ, tiếp xúc cọ–giấy và mực. Được cập nhật phân quyền và trạng thái trong `TEAM_SYNC.md`. |
 
+### Giai đoạn 5 — Tích hợp ROS 2 Humble, MuJoCo và RViz2
+
+Phân quyền người dùng duyệt ngày 14/12/2026 thay thế quyền của Agent 1 trong gói ROS 2 cho phạm vi này.
+
+| Thành viên | Trạng thái | File và thư mục được giao |
+|---|---|---|
+| Agent 3 (Codex) | [DONE] | `ros2_ws/src/robo_artist_ros2/*`, `ros2_ws/src/robo_artist_interfaces/*` gồm toàn bộ thư mục con, các script đã giao cho Codex, `outputs/ros2/*`, `ROS2_STAGE5.md`, `TEAM_SYNC.md` |
+
+- Gửi tên chữ qua action WriteWord, thực thi quỹ đạo qua FollowJointTrajectory, chỉ bridge phát trạng thái khớp đo được. Dùng đồng hồ mô phỏng cho TF, vị trí cọ, lực và đường vẽ. Giữ lại chế độ độc lập và các kiểm thử của giai đoạn trước.
+- Ngày 14/12/2026 đã build hai gói, chạy MuJoCo và RViz2, đạt 26/26 kiểm thử độc lập và 3/3 kiểm thử ROS 2. Đã thử tạm dừng, tiếp tục, hủy khi cọ chạm giấy, Home, xóa mực, reset và phát lại rosbag2. RMSE XY đạt 0,162 mm với Tâm và 0,168 mm với An. Cả hai chữ tiếp xúc 100% mẫu viết. Xem [hướng dẫn chạy và dữ liệu nghiệm thu](ROS2_STAGE5.md).
+
+- [DONE] Đã bổ sung bốn ảnh chụp MuJoCo, RViz2, cây TF và rqt_graph vào `outputs/ros2/figures/`. Tài liệu `ROS2_STAGE5.md` có chú thích và ảnh mực hai chữ. Gói `outputs/ros2/Bao_cao_Windows.zip` gồm ảnh, cây TF dạng vector và dữ liệu MATLAB.
+
+### Giai đoạn 4 — Thư pháp tiếng Việt trên giấy A4
+
+| Thành viên | Trạng thái | Phạm vi do người dùng duyệt |
+|---|---|---|
+| Agent 3 (Codex) | [DONE] | `scripts/calligraphy.py`, `tests/test_calligraphy.py`, `assets/calligraphy/*`, `outputs/calligraphy/*`, các file Codex đã được giao ở giai đoạn 3 và `TEAM_SYNC.md` |
+
+- Mẫu Tâm và An dùng SVG đường tâm, giữ thứ tự và chiều từng nét. Tọa độ trên giấy theo mm, truyền kế hoạch đến bộ điều khiển 4R và mô phỏng tiếp xúc hiện có. Đo quỹ đạo, lực tiếp xúc và xuất ảnh mực từ MuJoCo.
+- Dùng [Tâm](assets/calligraphy/tam.svg) và [An](assets/calligraphy/an.svg) làm mẫu cho chữ mới. SVG cần có `viewBox`. Mỗi đường bắt đầu bằng `M` là một nét. Hỗ trợ `M L H V Q C Z` và dạng tương đối viết thường, gộp nhóm `g` không biến đổi. Dùng đường tâm đã xác định thứ tự, chuyển các phép biến đổi về tọa độ trước khi nhập. Trình đọc chưa tách nét từ font, ảnh hoặc đường bao. Căn giữa theo viewBox, giữ tỷ lệ, đảo trục Y để đưa về hệ giấy. Lề mặc định 10 mm.
+- Khởi tăng dần độ nhấn, Hành nhấn mạnh hơn khi kéo xuống, Chuyển giảm độ nhấn tại đoạn cong gắt, Thu giảm dần trước khi nhấc cọ. Độ sâu đặt 0,11–0,545 mm. Nét mực được tạo từ điểm tiếp xúc và lực pháp tuyến đo trong MuJoCo. Điều khiển theo Z, chưa có vòng kín lực hoặc hiệu chuẩn cọ thật.
+- Đạt 26/26 kiểm thử trong `tests/`. Tâm có 6 nét, vẽ trong 33,060 s, RMSE XY 0,162 mm. An có 4 nét, vẽ trong 21,298 s, RMSE XY 0,168 mm. Cả hai có lực tiếp xúc ở 100% mẫu pha vẽ. CSV bổ sung `stroke_id` và `brush_phase`. Xem [báo cáo nghiệm thu từng nét](outputs/calligraphy/index.html). HTML là bản chụp đợt nghiệm thu, tùy chọn `--output` xuất PNG, CSV và JSON.
+
+```bash
+~/mujoco-env/bin/python scripts/calligraphy.py --word Tâm
+~/mujoco-env/bin/python scripts/calligraphy.py --word An
+~/mujoco-env/bin/python scripts/calligraphy.py --svg assets/calligraphy/tam.svg --headless --output outputs/calligraphy
+~/mujoco-env/bin/python -m unittest discover -s tests -v
+```
+
+### 3.7 — Nối nét và điều chỉnh vận tốc
+
+| Thành viên | Trạng thái | Phạm vi tiếp tục trong các file đã được giao ở 3.5–3.6 |
+|---|---|---|
+| Agent 3 (Codex) | [DONE] | `scripts/trajectory.py`, `scripts/geometry_demo.py`, `tests/test_trajectory.py`, `outputs/geometry/continuous.*`, `TEAM_SYNC.md` |
+
+- Giữ đơn vị mm trên giấy, m/rad trong mô phỏng và giao diện `Plan`. Nối các đoạn trong cùng một lần hạ cọ, điều chỉnh vận tốc theo chiều dài cung và độ cong, kiểm chứng trên MuJoCo cùng các hình cũ.
+- Dùng `move_to` và `pen_down` một lần, gọi liên tiếp `line_to` hoặc `bezier_to(p1, p2, p3)` rồi `pen_up()`. Điểm đầu của mỗi đoạn là điểm cuối của đoạn trước. Đợi đến lúc nhấc cọ để tính vận tốc trên toàn nét. `bezier(p0, p1, p2, p3)` vẫn dành cho một nét riêng.
+- Đoạn thẳng giữ nội suy bậc năm. Đường cong dùng xấp xỉ chiều dài cung, nội suy Hermite và giới hạn vận tốc theo độ cong với hai lượt tính tăng tốc và giảm tốc. Mặc định khi hướng thay đổi đột ngột từ 25° trở lên, vận tốc đặt về 0 ở đỉnh và cọ vẫn hạ. Tham số mô phỏng cho đường cong là 55 mm/s, gia tốc tiếp tuyến 70 mm/s² và gia tốc pháp tuyến 40 mm/s².
+- Đạt 21/21 kiểm thử trong `tests/` với 11 bài vẽ MuJoCo. Đường thẳng 100 mm chia 1, 10, 100 và 1.000 đoạn đều mất 3,410 s trong pha vẽ. Bài `continuous` nối ba đoạn Bézier trong 11,146 s, tiếp xúc 100%, RMSE XY 0,205 mm, sai số XY lớn nhất 0,300 mm. Vận tốc XY mô phỏng qua hai điểm nối là 29,62 và 29,26 mm/s.
+- Xem [ảnh mực và biểu đồ vận tốc lần nghiệm thu 3.7](outputs/geometry/continuous.html). CSV bổ sung `speed_xy_ref_mm_s` và `speed_xy_actual_mm_s`. Lệnh xuất ghi lại CSV, PNG và JSON. HTML là bản chụp lần nghiệm thu. Kết quả 3.6 bên dưới được giữ để đối chiếu.
+
+```bash
+~/mujoco-env/bin/python scripts/geometry_demo.py --shape continuous
+~/mujoco-env/bin/python scripts/geometry_demo.py --shape continuous --headless --output outputs/geometry
+~/mujoco-env/bin/python -m unittest discover -s tests -v
+```
+
+### 3.5 và 3.6 — Phân quyền được người dùng duyệt ngày 14/12/2026
+
+| Thành viên | Trạng thái | File được giao độc quyền |
+|---|---|---|
+| Agent 3 (Codex) | [DONE] | `scripts/kinematics.py`, `scripts/trajectory.py`, `scripts/geometry_demo.py`, `scripts/brush_demo.py`, `tests/test_kinematics.py`, `tests/test_trajectory.py`, `tests/test_brush_demo.py`, `outputs/geometry/*` và cập nhật `TEAM_SYNC.md` |
+
+- 3.5 dùng hình học và giới hạn góc của MJCF đã đối chiếu với YAML và URDF. Tác vụ gồm x, y, z (m) và phi (rad). Gốc giấy ở góc dưới trái trên mặt giấy, tọa độ giấy theo mm.
+- 3.6 sinh quỹ đạo Cartesian theo bước thời gian MuJoCo, kiểm tra giới hạn khớp, chạy qua bộ điều khiển và tiếp xúc trong `Brush`. Xuất CSV đồng bộ theo thời gian mô phỏng. Giữ nguyên các file của Agent 1.
+- Kết quả ngày 14/12/2026 gồm 15/15 kiểm thử, đối chiếu FK và Jacobian trên 1.000 tư thế, kiểm tra IK trên 2.623 điểm A4 ở mỗi độ cao 0, +10 và −0,55 mm. Cả 10 bài hình học đều đạt. RMSE XY lớn nhất giữa các bài là 0,184 mm, sai số XY lớn nhất 0,304 mm. Lực tiếp xúc dương ở toàn bộ mẫu thuộc pha `draw`. Vận tốc và gia tốc khớp cực đại đạt 0,930 rad/s và 5,676 rad/s².
+- Xem [báo cáo nghiệm thu](outputs/geometry/index.html) và [số liệu tổng hợp](outputs/geometry/all.json). Báo cáo HTML là bản chụp lần chạy ngày 14/12. Lệnh xuất bên dưới tạo lại PNG, CSV và JSON. Cột tọa độ trong CSV theo hệ base (m), sai số theo mm, góc theo radian. Sai số Z có dấu bằng Z thực trừ Z đặt, gồm độ lệch do tiếp xúc mềm.
+- Để thêm nét, dùng `Drawing(brush.arm, brush.home, brush.model.opt.timestep)` rồi gọi `move_to(x, y)`, `pen_down(depth_mm)`, `line_to(x, y)`, `pen_up()`. Truyền kết quả `finish()` vào `execute(brush, plan)`. Mỗi hình bắt đầu từ một `Brush()` mới.
+
+```bash
+~/mujoco-env/bin/python scripts/geometry_demo.py --shape circle
+~/mujoco-env/bin/python scripts/geometry_demo.py --shape all --headless --output outputs/geometry
+~/mujoco-env/bin/python -m unittest discover -s tests -v
+```
+
 ### Phạm vi bổ sung do người dùng duyệt
 
 - `scripts/brush_demo.py` đọc MJCF hiện có và STL của Agent 1, bổ sung tiếp xúc và texture trong bộ nhớ. Giữ nguyên file gốc, tư thế Home, khối lượng và các servo vị trí. Đơn vị SI, trục cọ hướng xuống, lấy lực pháp tuyến của đúng cặp đầu cọ và giấy để tạo mực.

@@ -2,7 +2,7 @@
 <package format="3">
   <name>robo_artist_ros2</name>
   <version>0.1.0</version>
-  <description>Stage 1 ROS 2 Humble URDF + CAD STL visualization and joint testing in RViz2.</description>
+  <description>4R MuJoCo calligraphy, ROS 2 actions, RViz2 and telemetry.</description>
   <maintainer email="maintainer@example.org">Robo Artist Project</maintainer>
   <license>MIT</license>
 
@@ -22,6 +22,16 @@
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>ros2launch</exec_depend>
+  <depend>robo_artist_interfaces</depend>
+  <exec_depend>action_msgs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>rosgraph_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>rosbag2</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
 
   <test_depend>python3-pytest</test_depend>
   <test_depend>tf2_msgs</test_depend>
