@@ -1,6 +1,4 @@
-"""Generate SVG strokes once and delegate the complete motion to the bridge."""
-
-import unicodedata
+"""Compose text strokes once and delegate the complete motion to the bridge."""
 
 import numpy as np
 import rclpy
@@ -10,11 +8,7 @@ from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
 from robo_artist_interfaces.action import WriteWord
 
-from .motion import CalligraphyBrush, Follow, SAMPLES, STEP_NS, WORDS, make_word, to_goal
-
-
-def word_key(name):
-    return WORDS.get(unicodedata.normalize("NFC", name.strip()).casefold())
+from .motion import CalligraphyBrush, Follow, STEP_NS, make_text, normalize_word, to_goal
 
 
 class Planner(Node):
@@ -34,7 +28,11 @@ class Planner(Node):
         )
 
     def accept(self, req):
-        if self.busy or not word_key(req.word) or not self.controller.server_is_ready():
+        if self.busy or not self.controller.server_is_ready():
+            return GoalResponse.REJECT
+        try:
+            normalize_word(req.word)
+        except ValueError:
             return GoalResponse.REJECT
         self.busy = True
         return GoalResponse.ACCEPT
@@ -47,8 +45,8 @@ class Planner(Node):
     async def execute(self, goal):
         result = WriteWord.Result()
         try:
-            key = word_key(goal.request.word)
-            plan = make_word(self.brush, SAMPLES / (key + ".svg"))
+            word = normalize_word(goal.request.word)
+            plan = make_text(self.brush, word)
             strokes = np.cumsum((plan.phase == "lower") & np.r_[True, plan.phase[:-1] != "lower"])
             result.strokes = int(strokes[-1])
 
@@ -82,7 +80,7 @@ class Planner(Node):
                 goal.canceled()
             elif outcome.status == GoalStatus.STATUS_SUCCEEDED:
                 result.success = True
-                result.message = "Completed " + key
+                result.message = "Completed " + word
                 goal.succeed()
             else:
                 goal.abort()

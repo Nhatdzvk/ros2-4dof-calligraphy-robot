@@ -1,0 +1,135 @@
+{
+  "duration_s": 74.728,
+  "draw_duration_s": 35.988,
+  "strokes": 12,
+  "xy_rmse_mm": 0.13237813390223374,
+  "xy_max_mm": 0.2772768528519458,
+  "contact_fraction": 1.0,
+  "mean_force_N": 0.34796229935718376,
+  "peak_speed_rad_s": 0.9188513164050843,
+  "peak_accel_rad_s2": 5.481239028052472,
+  "ink_pixels": 18689,
+  "passed": true,
+  "per_stroke": [
+    {
+      "stroke_id": 1,
+      "draw_s": 3.89,
+      "xy_rmse_mm": 0.12527060039417678,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.16505886916283807,
+        0.8604349139163593
+      ]
+    },
+    {
+      "stroke_id": 2,
+      "draw_s": 2.024,
+      "xy_rmse_mm": 0.12179279836341834,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.14147836767559155,
+        0.7624884060491867
+      ]
+    },
+    {
+      "stroke_id": 3,
+      "draw_s": 0.678,
+      "xy_rmse_mm": 0.12225978245799286,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.02642893617060105,
+        0.7698241077186563
+      ]
+    },
+    {
+      "stroke_id": 4,
+      "draw_s": 3.952,
+      "xy_rmse_mm": 0.11921380197676737,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.13059630232445962,
+        0.652910862042704
+      ]
+    },
+    {
+      "stroke_id": 5,
+      "draw_s": 0.68,
+      "xy_rmse_mm": 0.12417611271828659,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.030017236755434662,
+        0.7492251566882989
+      ]
+    },
+    {
+      "stroke_id": 6,
+      "draw_s": 1.474,
+      "xy_rmse_mm": 0.0794459654156417,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.13154441174972686,
+        0.655113879288858
+      ]
+    },
+    {
+      "stroke_id": 7,
+      "draw_s": 2.368,
+      "xy_rmse_mm": 0.14898683882343444,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.1237104605081825,
+        0.6848224490901487
+      ]
+    },
+    {
+      "stroke_id": 8,
+      "draw_s": 0.954,
+      "xy_rmse_mm": 0.03916806614360855,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.12313814216732612,
+        0.46689721430907166
+      ]
+    },
+    {
+      "stroke_id": 9,
+      "draw_s": 1.512,
+      "xy_rmse_mm": 0.12644356678919902,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.10876186223538178,
+        0.3170268255365467
+      ]
+    },
+    {
+      "stroke_id": 10,
+      "draw_s": 3.894,
+      "xy_rmse_mm": 0.14237776901644572,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.10855166791512189,
+        0.6094394290861758
+      ]
+    },
+    {
+      "stroke_id": 11,
+      "draw_s": 5.952,
+      "xy_rmse_mm": 0.1416157706558031,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.0932869941598612,
+        0.530933771225653
+      ]
+    },
+    {
+      "stroke_id": 12,
+      "draw_s": 8.61,
+      "xy_rmse_mm": 0.1433754896868666,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.06887370969088999,
+        0.540504938576223
+      ]
+    }
+  ]
+}

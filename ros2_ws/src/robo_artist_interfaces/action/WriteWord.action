@@ -1,4 +1,4 @@
-# Built-in Vietnamese centerline sample: Tâm, tam or An
+# A single line of Vietnamese or basic Latin text, up to 24 NFC characters.
 string word
 ---
 bool success

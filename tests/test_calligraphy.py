@@ -3,19 +3,67 @@
 import csv
 import io
 from pathlib import Path
+import string
 import sys
 from tempfile import TemporaryDirectory
+import unicodedata
 import unittest
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from calligraphy import CalligraphyBrush, SAMPLES, load_strokes, make_word, stroke_profile
+from calligraphy import (
+    CalligraphyBrush,
+    SAMPLES,
+    _compose,
+    load_strokes,
+    make_text,
+    make_word,
+    normalize_word,
+    stroke_profile,
+)
 from geometry_demo import execute
 from trajectory import Drawing
 
 
 class CalligraphyTest(unittest.TestCase):
+    def test_vietnamese_alphabet_fits_a4(self):
+        chars = set(string.ascii_letters + string.digits + "đĐ")
+        for vowel in "aăâeêioôơuưyAĂÂEÊIOÔƠUƯY":
+            for tone in ("", "\u0300", "\u0301", "\u0309", "\u0303", "\u0323"):
+                chars.add(normalize_word(vowel + tone))
+        self.assertEqual(len(chars), 196)
+        for text in sorted(chars) + ["W" * 23 + "i", "Việt Nam", "O'Neil-2"]:
+            with self.subTest(text=text):
+                strokes, scale = _compose(normalize_word(text), [210, 297], 10)
+                self.assertGreater(scale, 0)
+                self.assertTrue(strokes)
+                for xy in strokes:
+                    self.assertTrue(np.all((xy >= 10) & (xy <= [200, 287])))
+                    self.assertGreaterEqual(stroke_profile(xy)[0][-1], 1)
+
+    def test_text_accents_and_input_validation(self):
+        self.assertEqual(normalize_word("  Nguye\u0302\u0303n "), "Nguyễn")
+        for text in ["", "   ", "--", "../An", "a/b", "A\nB", "A" * 25, "☀", "漢", "b\u0301"]:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                normalize_word(text)
+        for text, count in [("i", 2), ("í", 2), ("ị", 3), ("ễ", 3), ("ự", 3), ("Đ", 3)]:
+            strokes, _ = _compose(text, [210, 297], 10)
+            self.assertEqual(len(strokes), count)
+        for text in ["Tâm", "Đặng", "Phúc"]:
+            brush = CalligraphyBrush()
+            plan = make_text(brush, text)
+            decomposed = make_text(brush, unicodedata.normalize("NFD", text))
+            np.testing.assert_array_equal(plan.q, decomposed.q)
+
+    def test_composed_text_in_mujoco(self):
+        brush = CalligraphyBrush()
+        plan = make_text(brush, "Đức")
+        report = execute(brush, plan)
+        self.assertTrue(report["passed"], report)
+        self.assertEqual(report["strokes"], 7)
+        self.assertEqual(report["contact_fraction"], 1)
+
     def test_svg_origin_order_and_relative_coordinates(self):
         svg = io.StringIO("""<svg viewBox="10 20 190 190">
             <g><path d="M10 20 l 10,0 h10 v20 z m30 0 10 20"/>
@@ -71,7 +119,8 @@ class CalligraphyTest(unittest.TestCase):
         for word, expected in (("tam", 6), ("an", 4)):
             with self.subTest(word=word), TemporaryDirectory() as folder:
                 b = CalligraphyBrush()
-                plan = make_word(b, SAMPLES / f"{word}.svg")
+                plan = make_text(b, {"tam": "Tâm", "an": "An"}[word])
+                np.testing.assert_array_equal(plan.q, make_word(b, SAMPLES / f"{word}.svg").q)
                 draw = plan.phase == "draw"
                 self.assertEqual(set(plan.brush_phase[draw]), {"khoi", "hanh", "chuyen", "thu"})
                 self.assertTrue((plan.brush_phase[~draw] == "").all())

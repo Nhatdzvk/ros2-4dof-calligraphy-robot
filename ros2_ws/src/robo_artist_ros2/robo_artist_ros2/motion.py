@@ -11,7 +11,7 @@ from trajectory_msgs.msg import JointTrajectoryPoint
 
 SHARE = Path(get_package_share_directory("robo_artist_ros2"))
 sys.path.insert(0, str(SHARE / "scripts"))
-from calligraphy import CalligraphyBrush, SAMPLES, WORDS, make_word
+from calligraphy import CalligraphyBrush, make_text, normalize_word
 from trajectory import MAX_SPEED, MAX_ACCEL, quintic
 from geometry_demo import save_ink
 
@@ -33,6 +33,8 @@ def point(q, dq, step):
 
 def to_goal(plan):
     # Buffer the trajectory in one action. Hermite knots every 10 ms.
+    if (len(plan.q) - 1) * STEP_NS > 300_000_000_000:
+        raise ValueError("Writing exceeds 300 s. Split the text into shorter words.")
     goal = Follow.Goal()
     goal.trajectory.joint_names = NAMES
     last = len(plan.q) - 1

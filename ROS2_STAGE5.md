@@ -26,6 +26,36 @@ ros2 run robo_artist_ros2 write_word --word An
 - Bỏ `record:=true` để chỉ lưu CSV, JSON và PNG. Thêm `viewer:=false rviz:=false speed:=3.0` để chạy không mở cửa sổ. `speed` là hệ số tốc độ yêu cầu, tốc độ thực phụ thuộc CPU và hiển thị.
 - Có thể đổi `python:="$HOME/mujoco-env/bin/python"` và `output_dir:="$PWD/outputs/ros2"`. Hai terminal cần cùng `ROS_DOMAIN_ID` và `ROS_LOCALHOST_ONLY`. Tắt demo cũ trước khi chạy để tránh nhiều nguồn phát trạng thái khớp.
 
+## Giai đoạn 5.5 · Nhập chữ mới
+
+Nếu mô phỏng đang mở từ trước khi nâng cấp, hãy dừng launch rồi mở lại theo hướng dẫn Terminal 1. Trong Terminal 2, thay nội dung giữa hai dấu ngoặc kép bằng chữ muốn viết. Gửi từng lệnh và đợi robot về Home.
+
+```bash
+ros2 run robo_artist_ros2 write_word --word "Phúc"
+ros2 run robo_artist_ros2 write_word --word "Nguyễn"
+ros2 run robo_artist_ros2 write_word --word "Việt Nam"
+```
+
+Muốn chạy riêng với MuJoCo, dùng một trong hai lệnh dưới đây. Lệnh thứ hai lưu PNG, CSV và JSON mà không mở cửa sổ.
+
+```bash
+~/mujoco-env/bin/python scripts/calligraphy.py --word "Nhẫn"
+~/mujoco-env/bin/python scripts/calligraphy.py --word "Trường" --headless --output outputs/calligraphy
+```
+
+- Nhận một dòng từ 1 đến 24 ký tự sau khi chuẩn hóa Unicode NFC. Có thể gõ chữ Việt có dấu, chữ A–Z hoa và thường, số 0–9, khoảng trắng, dấu gạch ngang và dấu nháy đơn thẳng. Cần ít nhất một chữ cái hoặc chữ số. Các ký tự khác như chữ Hán và emoji sẽ bị từ chối.
+- Viết đúng `Tâm` hoặc `An` để dùng hai mẫu SVG gốc. Với các cách viết khác, chương trình giữ dấu và chữ hoa, thường như đã nhập. Ví dụ `Tam` sẽ cho chữ Tam không dấu. Tùy chọn `--svg` vẫn dùng được khi chạy riêng với MuJoCo.
+- Bộ sinh nét đọc [bảng chữ nét đơn](assets/calligraphy/letters.json), ghép chữ cái và dấu, tạo độ nghiêng rồi căn giữa trên một dòng. Mỗi lần nhấc cọ tách hai nét liên tiếp. Độ nhấn giảm khi chữ nhỏ. Từ càng dài thì các nét càng gần nhau. ROS 2 giới hạn mỗi quỹ đạo ở 300 giây mô phỏng, nên chia nhỏ nếu có quá nhiều nét.
+- Thay đổi nội dung `--word` không cần build lại. Nếu sửa bộ nét hoặc mã nguồn, hãy build lại hai gói rồi khởi động lại launch.
+
+| [Phúc](outputs/calligraphy/text/Phúc.png) | [Nguyễn](outputs/calligraphy/text/Nguyễn.png) | [Việt Nam](outputs/calligraphy/text/Việt%20Nam.png) |
+|---|---|---|
+| ![Phúc](outputs/calligraphy/text/Phúc.png) | ![Nguyễn](outputs/calligraphy/text/Nguyễn.png) | ![Việt Nam](outputs/calligraphy/text/Việt%20Nam.png) |
+
+Khi thực thi [Nhật Nguyễn](outputs/ros2/text/7946b05f98df4064ada8a19ea84a76b1.png) qua ROS 2, robot viết 17 nét trong 103,794 giây mô phỏng. RMSE XY đạt 0,110 mm, sai số XY lớn nhất 0,228 mm, tỷ lệ tiếp xúc khi viết 99,992%. Không ghi nhận mực trong lúc di chuyển trên cao.
+
+[Gói bổ sung cho Windows](outputs/ros2/Viet_chu_5_5_Windows.zip) chứa ảnh mực và JSON của tám ví dụ, kèm CSV của Nhật Nguyễn qua ROS 2 và Trường qua MuJoCo độc lập.
+
 ## Điều khiển và quan sát
 
 Trong terminal đã nạp ROS 2, chạy từng lệnh tùy nhu cầu.
@@ -47,7 +77,7 @@ Trong RViz2, dùng hệ `base_link`. Nét đặt màu xanh lá, vệt đo màu x
 
 ## Luồng dữ liệu
 
-1. Action `/write_word` (`robo_artist_interfaces/action/WriteWord`) nhận `Tâm`, `Tam` hoặc `An`. Planner dùng SVG và IK của Giai đoạn 4, trả tiến độ từ 0 tới 1, số thứ tự nét và pha bút.
+1. Action `/write_word` (`robo_artist_interfaces/action/WriteWord`) nhận văn bản trong trường `word`. Planner tạo đường tâm từ bộ chữ hoặc mẫu SVG, dùng IK của Giai đoạn 4 và trả tiến độ từ 0 tới 1, số thứ tự nét và pha bút.
 2. Planner gửi một goal `/follow_joint_trajectory` (`control_msgs/action/FollowJointTrajectory`) với các điểm cách nhau 10 ms và điểm cuối. Bridge nội suy Hermite mỗi 2 ms, chạy điều khiển và tiếp xúc MuJoCo ở 500 Hz. Mỗi lần chỉ nhận một quỹ đạo.
 3. Bridge là nguồn duy nhất của `/joint_states`. Nó phát cùng dấu thời gian với `/clock`, `/brush_pose` và `/brush_force` ở 100 Hz theo thời gian mô phỏng. `robot_state_publisher` dùng URDF để phát `/tf` và `/tf_static`. RViz2 được đặt ở 40 khung hình/giây.
 4. Bridge tạo các marker và lấy mẫu CSV trực tiếp trong vòng mô phỏng để tránh mất mẫu qua DDS. Một luồng riêng ghi kết quả ra đĩa. `/run_summary` phát JSON sau khi lưu.
@@ -126,4 +156,4 @@ python3 -B -m pytest -p no:cacheprovider -q ros2_ws/src/robo_artist_ros2/test
 ~/mujoco-env/bin/python -B -m unittest discover -s tests
 ```
 
-Kiểm thử tích hợp cần DDS trên localhost. Nó chạy mô phỏng riêng không mở cửa sổ, kiểm tra quỹ đạo lỗi, lệnh trùng, tạm dừng, viết An, hủy Tâm khi đang tiếp xúc, Home, xóa mực và reset. Kiểm thử đối chiếu góc với TF và vị trí đầu cọ với chuỗi TF đến `brush_tip` tại cùng thời điểm.
+Kiểm thử tích hợp cần DDS trên localhost. Nó chạy mô phỏng riêng không mở cửa sổ, kiểm tra quỹ đạo lỗi, lệnh trùng, tạm dừng, viết An, hủy Tâm khi đang tiếp xúc, Home, xóa mực, reset và viết Phúc từ bộ nét. Kiểm thử đối chiếu góc với TF và vị trí đầu cọ với chuỗi TF đến `brush_tip` tại cùng thời điểm.

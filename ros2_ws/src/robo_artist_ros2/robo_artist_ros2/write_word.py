@@ -11,7 +11,7 @@ from robo_artist_interfaces.action import WriteWord
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--word", default="Tâm")
+    parser.add_argument("--word", default="Tâm", help="Vietnamese text, e.g. Phúc or 'Việt Nam'")
     args = parser.parse_args(remove_ros_args()[1:])
     rclpy.init(signal_handler_options=SignalHandlerOptions.NO)
     node = rclpy.create_node("write_word_client")
@@ -33,7 +33,10 @@ def main():
         rclpy.spin_until_future_complete(node, request)
         handle = request.result()
         if not handle.accepted:
-            raise SystemExit("Rejected. Check bridge readiness, busy state and word (Tâm/An).")
+            raise SystemExit(
+                "Rejected. Wait for the bridge to be ready and idle. Use 1–24 characters "
+                "(Vietnamese, Latin A-Z, digits, spaces, hyphens or apostrophes)."
+            )
         future = handle.get_result_async()
         try:
             rclpy.spin_until_future_complete(node, future)

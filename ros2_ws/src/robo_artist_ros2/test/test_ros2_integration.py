@@ -122,7 +122,8 @@ def test_write_word_and_cancel(tmp_path, monkeypatch):
         assert node.count_publishers("joint_states") == 1
         invalid = wait(controller.send_goal_async(FollowJointTrajectory.Goal()))
         assert wait(invalid.get_result_async()).status == GoalStatus.STATUS_ABORTED
-        assert not write("invalid").accepted
+        assert not write("../An").accepted
+        assert not write(" ").accepted
         goal = write("An")
         assert goal.accepted, log.read_text()
         until(lambda: feedback and feedback[-1].progress > 0.1)
@@ -170,6 +171,15 @@ def test_write_word_and_cancel(tmp_path, monkeypatch):
         home_start = clock[-1]
         until(lambda: clock[-1] >= home_start + 1_000_000_000)
         assert trigger("reset_simulation")
+        goal = write("Phúc")
+        assert goal.accepted, log.read_text()
+        result = wait(goal.get_result_async(), 65)
+        assert result.status == GoalStatus.STATUS_SUCCEEDED, result.result.message
+        assert result.result.success and result.result.strokes == 6
+        prefix = tmp_path / result.result.run_id
+        report = json.loads(prefix.with_suffix(".json").read_text())
+        assert report["contact_fraction"] >= 0.99 and report["ink_during_travel"] == 0
+        assert report["xy_rmse_mm"] < 0.5 and report["xy_max_mm"] < 1
     finally:
         if proc.poll() is None:
             os.kill(proc.pid, signal.SIGINT)

@@ -1,6 +1,7 @@
-"""Write Tâm, An or an ordered centerline SVG with the MuJoCo A4 brush."""
+"""Write Vietnamese text or an ordered centerline SVG with the MuJoCo A4 brush."""
 
 import argparse
+from functools import lru_cache
 import json
 from pathlib import Path
 import re
@@ -20,7 +21,8 @@ else:
 
 
 SAMPLES = Path(__file__).resolve().parents[1] / "assets/calligraphy"
-WORDS = {"tâm": "tam", "tam": "tam", "an": "an"}
+PRESETS = {"Tâm": "tam", "An": "an"}
+MAX_CHARS = 24
 TOKEN = re.compile(r"[a-zA-Z]|[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?")
 ARITY = {"M": 2, "L": 2, "H": 1, "V": 1, "Q": 4, "C": 6, "Z": 0}
 
@@ -114,12 +116,7 @@ def _sample(control):
     return np.hstack((v**3, 3 * v * v * u, 3 * v * u * u, u**3)) @ control
 
 
-def load_strokes(source, paper_size, margin=10.0):
-    """Fit the viewBox to the sheet, preserving aspect ratio and stroke order."""
-    root = ET.parse(source).getroot()
-    if root.tag.split("}")[-1] != "svg":
-        raise ValueError("Expected SVG")
-    box = np.array(root.get("viewBox", "").replace(",", " ").split(), dtype=float)
+def _fit(paths, box, paper_size, margin):
     sheet = np.asarray(paper_size, dtype=float)
     if box.size != 4 or not np.isfinite(box).all() or np.any(box[2:] <= 0):
         raise ValueError("SVG needs a finite viewBox with positive dimensions")
@@ -128,27 +125,123 @@ def load_strokes(source, paper_size, margin=10.0):
     scale = np.min((sheet - 2 * margin) / box[2:])
     centre = box[:2] + box[2:] / 2
     strokes = []
+    for segments in paths:
+        parts = []
+        for segment in segments:
+            control = (segment - centre) * [scale, -scale] + sheet / 2
+            if not parts:
+                parts.append(control[:1])
+            parts.append(_sample(control))
+        xy = np.vstack(parts)
+        xy = xy[np.r_[True, np.linalg.norm(np.diff(xy, axis=0), axis=1) > 1e-8]]
+        if len(xy) < 2 or np.any(xy < 4) or np.any(xy > sheet - 4):
+            raise ValueError("Empty stroke or insufficient space for ink on A4")
+        strokes.append(xy)
+    if not strokes:
+        raise ValueError("No centerline strokes in SVG")
+    return strokes, scale
+
+
+def load_strokes(source, paper_size, margin=10.0):
+    """Fit the viewBox to the sheet, preserving aspect ratio and stroke order."""
+    root = ET.parse(source).getroot()
+    if root.tag.split("}")[-1] != "svg":
+        raise ValueError("Expected SVG")
+    box = np.array(root.get("viewBox", "").replace(",", " ").split(), dtype=float)
+    paths = []
     for item in root.iter():
         tag = item.tag.split("}")[-1]
         if tag not in {"svg", "g", "title", "desc", "path"} or "transform" in item.attrib:
             raise ValueError(f"Use plain, untransformed centerline paths (found {tag})")
         if tag != "path":
             continue
-        for segments in _paths(item.get("d", "")):
-            parts = []
-            for segment in segments:
-                control = (segment - centre) * [scale, -scale] + sheet / 2
-                if not parts:
-                    parts.append(control[:1])
-                parts.append(_sample(control))
-            xy = np.vstack(parts)
-            xy = xy[np.r_[True, np.linalg.norm(np.diff(xy, axis=0), axis=1) > 1e-8]]
-            if len(xy) < 2 or np.any(xy < 4) or np.any(xy > sheet - 4):
-                raise ValueError("Empty stroke or insufficient space for ink on A4")
-            strokes.append(xy)
-    if not strokes:
-        raise ValueError("No centerline strokes in SVG")
-    return strokes
+        paths.extend(_paths(item.get("d", "")))
+    return _fit(paths, box, paper_size, margin)[0]
+
+
+# Handwritten alphabet. Each entry stores the advance and ordered pen paths.
+# Baseline y=10, lowercase top y=4, uppercase top y=0. Slant after adding marks.
+@lru_cache(maxsize=1)
+def _letters():
+    return json.loads((SAMPLES / "letters.json").read_text(encoding="utf-8"))
+
+
+_MARKS = {
+    "\u0302": "M-1.6 -1 Q-0.5 -1.6 0 -2.6 Q0.7 -1.5 1.6 -1",
+    "\u0306": "M-1.5 -2.4 Q0 0.5 1.5 -2.4",
+    "\u031b": "M0 0 Q2.1 0.3 1.6 -1.8",
+    "\u0301": "M1 -2.9 L-0.7 -1.1",
+    "\u0300": "M-1 -2.9 L0.7 -1.1",
+    "\u0309": "M-0.8 -2.7 C0.2 -3.8 1.9 -2.4 0 -1",
+    "\u0303": "M-1.7 -1.4 C-0.7 -3.7 0.7 -0.1 1.7 -2.5",
+    "\u0323": "M0.15 1.4 L-0.15 2.8",
+}
+_TONE_ABOVE = {"\u0301", "\u0300", "\u0309", "\u0303"}
+_VOWELS = set("aàáảãạăằắẳẵặâầấẩẫậeèéẻẽẹêềếểễệiìíỉĩịoòóỏõọôồốổỗộơờớởỡợuùúủũụưừứửữựyỳýỷỹỵ")
+
+
+def normalize_word(word):
+    """Only accept single-line text. Never interpret a word as a filesystem path."""
+    word = unicodedata.normalize("NFC", word.strip(" "))
+    if not 1 <= len(word) <= MAX_CHARS or not any(c.isalnum() for c in word):
+        raise ValueError(f"Enter 1–{MAX_CHARS} characters including a letter or digit")
+    for c in word:
+        if c not in _letters() and c not in " Đđ" and c.lower() not in _VOWELS:
+            raise ValueError(
+                f"Unsupported character {c!r}. Use Vietnamese or Latin A-Z, digits, spaces, - or '"
+            )
+    return word
+
+
+def _accents(base, marks, advance):
+    if base == "đ":
+        yield "M2.8 2 L6.5 1.8", 0, 0
+    if base == "Đ":
+        yield "M-0.4 5 L4.3 4.8", 0, 0
+    if base == "i" and not _TONE_ABOVE.intersection(marks):
+        yield "M1.2 1 L1 2.4", 0, 0
+    top = 0 if base.isupper() else 4
+    x = {"i": 1.1, "e": 2.4, "A": 5.7}.get(base, (advance - 1.3) / 2)
+    for mark in marks:
+        mx, my = x, top
+        if mark == "\u031b":
+            mx, my = advance - 2.2, top + 0.5
+        elif mark == "\u0323":
+            my = 13.8 if base == "y" else 10
+        elif mark in _TONE_ABOVE and ("\u0302" in marks or "\u0306" in marks):
+            my -= 2.6
+        yield _MARKS[mark], mx, my
+
+
+def _compose(word, paper_size, margin):
+    paths = []
+    cursor = 0
+    for c in word:
+        if c == " ":
+            cursor += 4
+            continue
+        base, *marks = unicodedata.normalize("NFD", c)
+        advance, body = _letters()[{"đ": "d", "Đ": "D"}.get(base, base)]
+        for data, dx, dy in [(body, 0, 0), *_accents(base, marks, advance)]:
+            for segments in _paths(data):
+                for segment in segments:
+                    segment += [cursor + dx, dy]
+                    segment[:, 0] += 0.22 * (10 - segment[:, 1])
+                paths.append(segments)
+        cursor += advance
+
+    # Bound all Bézier controls, including detached marks and descenders.
+    points = np.vstack([s for path in paths for s in path])
+    centre = (points.min(axis=0) + points.max(axis=0)) / 2
+    size = np.maximum(np.ptp(points, axis=0) + 1, [9, 13])
+    strokes, scale = _fit(paths, np.r_[centre - size / 2, size], paper_size, margin)
+    # At very small scales, keep detached dots above the planner's 1 mm minimum.
+    for xy in strokes:
+        length = np.linalg.norm(np.diff(xy, axis=0), axis=1).sum()
+        if length < 1:
+            midpoint = (xy[0] + xy[-1]) / 2
+            xy[:] = midpoint + (xy - midpoint) * (1.05 / length)
+    return strokes, scale
 
 
 def stroke_profile(xy):
@@ -188,10 +281,25 @@ def stroke_profile(xy):
 
 
 def make_word(brush, source, margin=10.0):
+    return _plan(brush, load_strokes(source, brush.arm.paper_size, margin))
+
+
+def make_text(brush, word, margin=10.0):
+    word = normalize_word(word)
+    if word in PRESETS:
+        return make_word(brush, SAMPLES / (PRESETS[word] + ".svg"), margin)
+    strokes, scale = _compose(word, brush.arm.paper_size, margin)
+    # Thin downstrokes on smaller letters to keep counters and marks legible.
+    return _plan(brush, strokes, min(1.0, scale / 5))
+
+
+def _plan(brush, strokes, pressure=1.0):
     pen = Drawing(brush.arm, brush.home, brush.model.opt.timestep)
     profiles = []
-    for xy in load_strokes(source, brush.arm.paper_size, margin):
+    for xy in strokes:
         distance, depth, phase = stroke_profile(xy)
+        if pressure < 1:
+            depth = 0.11 + (depth - 0.11) * pressure
         pen.pressure_stroke(xy, depth)
         profiles.append((distance, phase))
     plan = pen.finish()
@@ -211,24 +319,24 @@ def make_word(brush, source, margin=10.0):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--word", default="Tâm", help="Tâm (tam) or An")
+    group.add_argument("--word", default="Tâm", help="Vietnamese text, e.g. Phúc or 'Việt Nam'")
     group.add_argument("--svg", type=Path, help="Ordered centerline SVG with viewBox")
     parser.add_argument("--margin", type=float, default=10.0, help="Fit margin in mm")
     parser.add_argument("--headless", action="store_true")
     parser.add_argument("--output", type=Path, help="Directory for ink PNG, CSV and JSON")
     args = parser.parse_args()
-    source = args.svg
-    if source is None:
-        word = WORDS.get(unicodedata.normalize("NFC", args.word).casefold())
-        if not word:
-            parser.error("Choose Tâm, An or use --svg")
-        source = SAMPLES / f"{word}.svg"
     brush = CalligraphyBrush()
     try:
-        plan = make_word(brush, source, args.margin)
+        if args.svg is not None:
+            stem = args.svg.stem
+            plan = make_word(brush, args.svg, args.margin)
+        else:
+            word = normalize_word(args.word)
+            stem = PRESETS.get(word, "text-" + word.replace(" ", "_"))
+            plan = make_text(brush, word, args.margin)
     except (ET.ParseError, OSError, ValueError) as exc:
         parser.error(str(exc))
-    output = args.output / source.stem if args.output else None
+    output = args.output / stem if args.output else None
 
     def run(viewer):
         result = execute(brush, plan, viewer, output)

@@ -1,0 +1,13 @@
+{
+  "run_id": "362015b23aa64e31a08f9f379cb93f24",
+  "status": "completed",
+  "samples": 57393,
+  "start_sim_s": 74.99,
+  "duration_s": 114.786,
+  "xy_rmse_mm": 0.10562577807131568,
+  "xy_max_mm": 0.23133950802658415,
+  "contact_fraction": 0.9997356478829801,
+  "peak_speed_rad_s": 0.9035896624336571,
+  "peak_accel_rad_s2": 5.514932558644858,
+  "ink_during_travel": 0
+}

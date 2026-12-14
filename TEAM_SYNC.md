@@ -68,6 +68,11 @@ ros2-4dof-calligraphy-robot-main/
 | **Agent 2 (Claude Code)** | `[STANDBY]` | Chờ giai đoạn điều khiển nâng cao hoặc `@review`. |
 | **Agent 3 (Codex / Kilo / Roo)** | `[DONE]` | Người dùng trực tiếp giao bổ sung `scripts/brush_demo.py` và `tests/test_brush_demo.py` cho ba bài thử chống sệ, tiếp xúc cọ–giấy và mực. Được cập nhật phân quyền và trạng thái trong `TEAM_SYNC.md`. |
 
+### Giai đoạn 5.5 — Viết chữ theo văn bản nhập
+
+- Agent 3 (Codex) [DONE] dùng `assets/calligraphy/letters.json`, `scripts/calligraphy.py`, `tests/test_calligraphy.py`, hai gói ROS 2, `ROS2_STAGE5.md` và thư mục kết quả đã giao. Giữ giao diện `--word` và action `WriteWord`. Nhận tối đa 24 ký tự Việt, Latin cơ bản và số trên một dòng, kèm khoảng trắng, gạch ngang và nháy đơn. Mẫu viết tay gốc áp dụng cho đúng `Tâm` và `An`. Các cách viết khác giữ nguyên dấu và kiểu chữ đã gõ.
+- Đạt 29/29 kiểm thử độc lập và 3/3 kiểm thử ROS 2. Đã kiểm tra tạo quỹ đạo và giải mã cho 196 ký tự đơn. ROS 2 viết “Nhật Nguyễn” trong 17 nét với RMSE XY 0,110 mm. Xem [dữ liệu bổ sung cho Windows](outputs/ros2/Viet_chu_5_5_Windows.zip).
+
 ### Giai đoạn 5 — Tích hợp ROS 2 Humble, MuJoCo và RViz2
 
 Phân quyền người dùng duyệt ngày 14/12/2026 thay thế quyền của Agent 1 trong gói ROS 2 cho phạm vi này.

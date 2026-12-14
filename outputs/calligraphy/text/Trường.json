@@ -1,0 +1,115 @@
+{
+  "duration_s": 70.558,
+  "draw_duration_s": 38.058,
+  "strokes": 10,
+  "xy_rmse_mm": 0.14738088364413993,
+  "xy_max_mm": 0.30941676583483263,
+  "contact_fraction": 1.0,
+  "mean_force_N": 0.3780647451357925,
+  "peak_speed_rad_s": 0.9154833360842919,
+  "peak_accel_rad_s2": 5.602580532542346,
+  "ink_pixels": 22228,
+  "passed": true,
+  "per_stroke": [
+    {
+      "stroke_id": 1,
+      "draw_s": 1.894,
+      "xy_rmse_mm": 0.04523789542564809,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.1408611161878882,
+        0.6862483986026805
+      ]
+    },
+    {
+      "stroke_id": 2,
+      "draw_s": 2.246,
+      "xy_rmse_mm": 0.1879738353706028,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.1783752974531503,
+        0.9463948546628904
+      ]
+    },
+    {
+      "stroke_id": 3,
+      "draw_s": 5.052,
+      "xy_rmse_mm": 0.1309263223436266,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.13313061461432915,
+        0.8620464164203095
+      ]
+    },
+    {
+      "stroke_id": 4,
+      "draw_s": 6.4,
+      "xy_rmse_mm": 0.14768791115103244,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.10048008969521316,
+        0.784072917847141
+      ]
+    },
+    {
+      "stroke_id": 5,
+      "draw_s": 1.092,
+      "xy_rmse_mm": 0.07022846814551938,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.10875518227774417,
+        0.4686028414160817
+      ]
+    },
+    {
+      "stroke_id": 6,
+      "draw_s": 4.97,
+      "xy_rmse_mm": 0.14727258130751886,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.10909697907464672,
+        0.6227789990476612
+      ]
+    },
+    {
+      "stroke_id": 7,
+      "draw_s": 1.092,
+      "xy_rmse_mm": 0.07413379225258136,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.0956924161006394,
+        0.4337707924116677
+      ]
+    },
+    {
+      "stroke_id": 8,
+      "draw_s": 0.86,
+      "xy_rmse_mm": 0.1270170972921094,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.06606486496877322,
+        0.6971628123242346
+      ]
+    },
+    {
+      "stroke_id": 9,
+      "draw_s": 5.466,
+      "xy_rmse_mm": 0.1665036702567965,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.09257926865754663,
+        0.6753299826604211
+      ]
+    },
+    {
+      "stroke_id": 10,
+      "draw_s": 8.986,
+      "xy_rmse_mm": 0.16090018029675285,
+      "contact_fraction": 1.0,
+      "force_range_N": [
+        0.08288906785861798,
+        0.5550973466392471
+      ]
+    }
+  ]
+}
