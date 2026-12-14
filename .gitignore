@@ -1,23 +1,14 @@
-# Python & uv
-.venv/
+# Python cache & build artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
-dist/
 build/
+dist/
 .pytest_cache/
-.ruff_cache/
+.venv*/
 
-# Blender & heavy render scratch files
-*.blend
-*.blend1
-*.blend2
-*.mp4
-*.avi
-outputs/
-
-# ROS2 colcon workspace build artifacts (Linux)
+# ROS 2 colcon workspace artifacts
 ros2_ws/build/
 ros2_ws/install/
 ros2_ws/log/

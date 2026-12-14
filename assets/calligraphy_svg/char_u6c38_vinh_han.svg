@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120">
-  <path id="stroke_1" d="M 44 14 C 49 20, 53 25, 56 30" data-widths="1.5,5.0,1.4" fill="none" stroke="#111111" stroke-width="4.0" stroke-linecap="round"/>
-  <path id="stroke_2" d="M 28 38 C 38 37, 46 36, 52 36 C 52 58, 52 80, 51 98 C 50 104, 44 103, 36 96" data-widths="1.8,4.6,5.4,4.6,0.9" fill="none" stroke="#111111" stroke-width="4.0" stroke-linecap="round"/>
-  <path id="stroke_3" d="M 18 58 C 26 56, 33 55, 38 55 C 34 68, 25 82, 14 92" data-widths="1.8,4.2,4.6,3.4,0.9" fill="none" stroke="#111111" stroke-width="4.0" stroke-linecap="round"/>
-  <path id="stroke_4" d="M 78 44 C 70 52, 62 58, 54 63" data-widths="2.2,4.6,1.1" fill="none" stroke="#111111" stroke-width="4.0" stroke-linecap="round"/>
-  <path id="stroke_5" d="M 53 62 C 64 74, 76 86, 90 94" data-widths="1.6,4.8,5.6,1.0" fill="none" stroke="#111111" stroke-width="4.0" stroke-linecap="round"/>
-</svg>

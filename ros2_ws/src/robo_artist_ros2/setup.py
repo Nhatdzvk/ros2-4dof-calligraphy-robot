@@ -1,24 +1,23 @@
-from pathlib import Path
 from os.path import relpath
+from pathlib import Path
 from setuptools import setup
 
 name = "robo_artist_ros2"
 here = Path(__file__).resolve().parent
 repo = here.parents[2]
 share = "share/" + name
+
 resources = [
     ("share/ament_index/resource_index/packages", ["resource/" + name]),
-    (share, ["package.xml", "README_LINUX_ROS2.md"]),
+    (share, ["package.xml"]),
 ]
+
 for directory in (
     "launch",
     "rviz",
     "configs",
     "assets/meshes",
     "assets/urdf",
-    "assets/mjcf",
-    "assets/bundles_verified",
-    "assets/calligraphy_svg",
 ):
     base = here if directory in ("launch", "rviz") else repo
     sources = [
@@ -38,8 +37,7 @@ setup(
     zip_safe=False,
     entry_points={
         "console_scripts": [
-            "planner_node = robo_artist_ros2.planner_node:main",
-            "mujoco_sim_node = robo_artist_ros2.mujoco_sim_node:main",
+            "joint_demo_node = robo_artist_ros2.joint_demo_node:main",
         ]
     },
 )

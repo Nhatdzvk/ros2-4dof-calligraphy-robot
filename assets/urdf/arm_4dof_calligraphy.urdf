@@ -1,5 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <robot name="cobot_4dof_ur5_style">
+  <material name="mat_base_slate">
+    <color rgba="0.18 0.20 0.23 1.0" />
+  </material>
+  <material name="mat_shoulder_blue">
+    <color rgba="0.20 0.52 0.78 1.0" />
+  </material>
+  <material name="mat_upper_silver">
+    <color rgba="0.78 0.80 0.84 1.0" />
+  </material>
+  <material name="mat_forearm_silver">
+    <color rgba="0.74 0.77 0.81 1.0" />
+  </material>
+  <material name="mat_wrist_walnut">
+    <color rgba="0.22 0.17 0.14 1.0" />
+  </material>
   <link name="base_link">
     <inertial>
       <origin xyz="-2.4e-08 -2e-10 0.0302441076" />
@@ -10,6 +25,7 @@
       <geometry>
         <mesh filename="package://robo_artist_ros2/meshes/base_link.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="mat_base_slate" />
     </visual>
     <collision>
       <geometry>
@@ -27,6 +43,7 @@
       <geometry>
         <mesh filename="package://robo_artist_ros2/meshes/link1_shoulder.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="mat_shoulder_blue" />
     </visual>
     <collision>
       <geometry>
@@ -51,6 +68,7 @@
       <geometry>
         <mesh filename="package://robo_artist_ros2/meshes/link2_upper_arm.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="mat_upper_silver" />
     </visual>
     <collision>
       <geometry>
@@ -75,6 +93,7 @@
       <geometry>
         <mesh filename="package://robo_artist_ros2/meshes/link3_forearm.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="mat_forearm_silver" />
     </visual>
     <collision>
       <geometry>
@@ -99,6 +118,7 @@
       <geometry>
         <mesh filename="package://robo_artist_ros2/meshes/link4_wrist_brush.stl" scale="0.001 0.001 0.001" />
       </geometry>
+      <material name="mat_wrist_walnut" />
     </visual>
     <collision>
       <geometry>
